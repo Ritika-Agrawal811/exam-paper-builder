@@ -1,16 +1,24 @@
 import { Plus } from "lucide-react";
 import { useRef, useState } from "react";
 
-import { exams, type CategoryId, type ExamClass } from "@/config/classes";
+import {
+  exams,
+  formatFor,
+  type CategoryId,
+  type ExamClass,
+} from "@/config/classes";
 import { AddPaperDialog } from "@/features/library/add-paper-dialog";
+import { DeletePaperDialog } from "@/features/library/delete-paper-dialog";
 import { PaperRow } from "@/features/library/paper-row";
 import {
   defaultFileName,
   paperListKey,
+  paperSavedKeys,
   paperStorageKey,
   startingPapers,
 } from "@/features/library/papers";
-import { useSavedState, useSaveFailed } from "@/lib/saved-state";
+import { paperFormats } from "@/features/paper/model/formats";
+import { removeSaved, useSavedState, useSaveFailed } from "@/lib/saved-state";
 
 type ClassPapersProps = {
   examClass: ExamClass;
@@ -26,10 +34,19 @@ export function ClassPapers({ examClass, category }: ClassPapersProps) {
   );
   const saveFailed = useSaveFailed();
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const [deleting, setDeleting] = useState<{ id: string; name: string } | null>(
+    null,
+  );
 
   const shown = papers.filter(
     (paper) => exams[paper.examId].category === category,
   );
+
+  function deletePaper(id: string) {
+    removeSaved(paperSavedKeys(paperStorageKey(examClass.id, id)));
+    setPapers((all) => all.filter((paper) => paper.id !== id));
+    setDeleting(null);
+  }
 
   return (
     <div id="paper-table" role="tabpanel" className="mt-4">
@@ -60,6 +77,9 @@ export function ClassPapers({ examClass, category }: ClassPapersProps) {
                   {title}
                 </th>
               ))}
+              <th>
+                <span className="sr-only">Delete</span>
+              </th>
             </tr>
           </thead>
           <tbody className="divide-y divide-foreground/10">
@@ -68,13 +88,33 @@ export function ClassPapers({ examClass, category }: ClassPapersProps) {
                 key={paper.id}
                 defaultName={defaultFileName(examClass.title, paper.name)}
                 examName={paper.examName}
+                format={paperFormats[formatFor(examClass, paper.examId)]}
                 href={`/class/${examClass.id}/${paper.id}`}
                 storageKey={paperStorageKey(examClass.id, paper.id)}
+                onDelete={(name) => setDeleting({ id: paper.id, name })}
               />
             ))}
+            {shown.length === 0 && (
+              <tr>
+                <td
+                  colSpan={6}
+                  className="px-4 py-8 text-center text-foreground/60"
+                >
+                  No papers yet.
+                </td>
+              </tr>
+            )}
           </tbody>
         </table>
       </div>
+
+      {deleting && (
+        <DeletePaperDialog
+          name={deleting.name}
+          onCancel={() => setDeleting(null)}
+          onConfirm={() => deletePaper(deleting.id)}
+        />
+      )}
 
       <AddPaperDialog
         ref={dialogRef}

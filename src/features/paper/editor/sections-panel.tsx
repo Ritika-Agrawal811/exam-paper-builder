@@ -59,7 +59,7 @@ export function SectionsPanel({
     label: `${letter}. ${name}`,
     icon: BookOpen,
     title: `Section ${letter} – ${name}`,
-    description: "Questions appear in the paper's table in this order.",
+    description: "Questions appear on the paper in this order.",
   }));
 
   // Falls back if the open section has since been removed.

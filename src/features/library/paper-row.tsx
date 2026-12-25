@@ -1,7 +1,7 @@
+import { Trash2 } from "lucide-react";
 import Link from "next/link";
 
-import { defaultLetterhead } from "@/features/paper/model/letterhead";
-import { defaultQuestions } from "@/features/paper/model/questions";
+import type { PaperFormat } from "@/features/paper/model/formats";
 import { useStoredText } from "@/lib/saved-state";
 
 type PaperRowProps = {
@@ -10,6 +10,10 @@ type PaperRowProps = {
   examName: string;
   href: string;
   storageKey: string;
+  /** Says what an untouched paper holds. */
+  format: PaperFormat;
+  /** Given the name the row shows. */
+  onDelete: (name: string) => void;
 };
 
 function parse<T>(text: string | null, fallback: T): T {
@@ -26,16 +30,18 @@ export function PaperRow({
   examName,
   href,
   storageKey,
+  format,
+  onDelete,
 }: PaperRowProps) {
   const name =
     parse(useStoredText(`${storageKey}:file-name`), "") || defaultName;
   const letterhead = parse(useStoredText(`${storageKey}:letterhead`), {
-    ...defaultLetterhead,
+    ...format.letterhead,
     examName,
   });
   const questions = parse(
     useStoredText(`${storageKey}:questions`),
-    defaultQuestions,
+    format.questions,
   );
   const count = Object.values(questions)
     .flat()
@@ -53,6 +59,18 @@ export function PaperRow({
       <td className="px-2 py-3 sm:px-4">{letterhead.set}</td>
       <td className="px-2 py-3 sm:px-4 tabular-nums">{count}</td>
       <td className="px-2 py-3 sm:px-4 tabular-nums">{letterhead.maximumMarks}</td>
+      <td className="w-10 py-1 pr-1 sm:pr-2">
+        {/* Raised above the row's link. */}
+        <button
+          type="button"
+          aria-label={`Delete ${name}`}
+          title="Delete"
+          onClick={() => onDelete(name)}
+          className="relative z-10 cursor-pointer rounded-md p-2 text-foreground/60 hover:bg-red-500/10 hover:text-red-600"
+        >
+          <Trash2 aria-hidden className="size-4" />
+        </button>
+      </td>
     </tr>
   );
 }

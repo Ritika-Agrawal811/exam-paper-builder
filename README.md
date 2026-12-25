@@ -42,6 +42,10 @@ src/
     import/            Question import from JSON (see docs/README.md)
 ```
 
+Paper patterns are listed in `features/paper/model/formats.ts`: `main` (one ruled
+table) and `periodic-test` (class 9 unit tests, set out section by section).
+`config/classes.ts` says which class uses which.
+
 `model/` imports nothing from the other folders. The saved work of a paper is
 held by `usePaper`, so each paper needs its own key (`paperStorageKey`).
 Changing an existing key hides the work already saved under it.

@@ -13,7 +13,7 @@ import type { PaperData } from "@/features/paper/model/paper";
 
 /** The letterhead and general instructions, above the question table. */
 export async function headingContent(
-  { letterhead, classNumeral, instructions }: PaperData,
+  { layout, letterhead, classNumeral, instructions }: PaperData,
   { run, para }: TextBuilders,
   contentWidth: number,
 ) {
@@ -29,6 +29,8 @@ export async function headingContent(
   } = letterhead;
 
   const heading: (Paragraph | Table)[] = [];
+  const sectioned = layout === "sectioned";
+  const underlined = sectioned ? { underline: {} } : {};
   if (logo) {
     const size = pixels(64);
     heading.push(
@@ -38,12 +40,16 @@ export async function headingContent(
       }),
     );
   }
-  heading.push(para("schoolName", schoolName, centred, caps));
-  for (const line of [
-    examName,
-    subject && `Sub-${subject}${subjectCode && ` (${subjectCode})`}`,
-    `Class-${classNumeral}`,
-  ]) {
+  heading.push(para("schoolName", schoolName, centred, { ...caps, ...underlined }));
+  const code = subjectCode && ` (${subjectCode})`;
+  if (examName) {
+    heading.push(
+      para("examDetails", examName, centred, { ...caps, ...underlined }),
+    );
+  }
+  for (const line of sectioned
+    ? [`Grade: ${classNumeral}`, subject && `Subject: ${subject}${code}`]
+    : [subject && `Sub-${subject}${code}`, `Class-${classNumeral}`]) {
     if (line) heading.push(para("examDetails", line, centred, caps));
   }
   if (set) heading.push(para("set", `Set-${set}`, centred, caps));
@@ -58,7 +64,11 @@ export async function headingContent(
   );
 
   if (instructions.length > 0) {
-    heading.push(para("instructionsHeading", "General Instructions:"));
+    heading.push(para(
+        "instructionsHeading",
+        sectioned ? "General instructions" : "General Instructions:",
+      ),
+    );
     for (const line of instructions) {
       heading.push(
         para("instructions", line, {

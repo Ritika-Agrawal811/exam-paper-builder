@@ -111,6 +111,8 @@ export async function questionContent(
   { run, para }: TextBuilders,
   /** Room inside the question column, after the cell's padding. */
   inner: number,
+  /** Saves room: options close under their question, map places in one row. */
+  tight = false,
 ) {
   const part: TextPart = isWritten(question.kind)
     ? "writtenQuestion"
@@ -160,6 +162,7 @@ export async function questionContent(
   }
 
   if (options.length > 0) {
+    const above = tight ? {} : gap;
     const title = question.kind === "mcq-match";
     if (title) content.push(para("question", "Options", gap));
     const perRow = question.optionsPerRow ?? 1;
@@ -167,15 +170,19 @@ export async function questionContent(
 
     if (perRow === 1) {
       options.forEach((_, i) =>
-        body(option(i), i === 0 && !title ? gap : {}),
+        body(option(i), i === 0 && !title ? above : {}),
       );
     } else {
-      if (!title) content.push(new Paragraph(gap));
+      if (!title && !tight) content.push(new Paragraph(gap));
       content.push(optionTable(options.length, perRow, option, inner, para));
     }
   }
 
-  places.forEach((place, i) => body(`${romanLabel(i)} ${place}`));
+  if (tight && places.length > 0) {
+    body(places.map((place, i) => `${optionLabel(i)} ${place}`).join("     "));
+  } else {
+    places.forEach((place, i) => body(`${romanLabel(i)} ${place}`));
+  }
 
   if (parts.length > 0) content.push(new Paragraph(gap));
   parts.forEach((subQuestion, i) =>
@@ -197,6 +204,12 @@ export async function questionContent(
   }
 
   // Word requires a cell to end with a paragraph, and this adds room below.
-  content.push(new Paragraph({ spacing: { before: twips(6) } }));
+  content.push(
+    new Paragraph({
+      spacing: tight
+        ? { line: twips(4), lineRule: "exact" }
+        : { before: twips(6) },
+    }),
+  );
   return content;
 }

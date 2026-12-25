@@ -18,7 +18,13 @@ export type QuestionType = {
 export type Instructions = {
   totalQuestions: string;
   /** The id stays the same when a section is renamed or others are removed. */
-  sections: { id: string; name: string }[];
+  sections: {
+    id: string;
+    name: string;
+    /** Planned number of questions and marks for each, where the format prints them. */
+    questionCount?: string;
+    marksEach?: string;
+  }[];
   marksPerSection: string;
   types: Record<QuestionTypeId, QuestionType>;
   mapDetails: string;
@@ -79,7 +85,7 @@ const marksText = (marks: string) =>
 /** Sections that have a name, each with its letter: A, B, C and so on. */
 export function namedSections(sections: Instructions["sections"]) {
   return sections
-    .map(({ id, name }) => ({ id, name: name.trim() }))
+    .map((section) => ({ ...section, name: section.name.trim() }))
     .filter(({ name }) => name)
     .map((section, index) => ({
       ...section,
@@ -148,4 +154,43 @@ export function buildInstructions(value: Instructions): string[] {
   }
 
   return [...lines, ...value.extraPoints.map((p) => p.trim()).filter(Boolean)];
+}
+
+/**
+ * The bullet points of a paper set out by type of question, saying which
+ * numbers are in which section.
+ */
+export function buildSectionedInstructions(
+  sections: {
+    letter: string;
+    name: string;
+    firstNumber: number;
+    count: number;
+    marksEach?: string;
+  }[],
+  extraPoints: string[],
+): string[] {
+  const lines = ["All questions are compulsory."];
+
+  if (sections.length > 0) {
+    const count = numberWords[sections.length - 1] ?? String(sections.length);
+    const noun = sections.length === 1 ? "section" : "sections";
+    const letters = joinList(sections.map(({ letter }) => letter));
+    lines.push(
+      `The question paper has ${count.toLowerCase()} ${noun} – Section ${letters}.`,
+    );
+  }
+
+  for (const { letter, name, firstNumber, count, marksEach } of sections) {
+    const marks = marksEach?.trim();
+    if (count === 0 || !marks) continue;
+
+    lines.push(
+      count === 1
+        ? `Section ${letter}: ${name.replace(/s$/, "")} No. ${firstNumber} is of ${marksText(marks)}.`
+        : `Section ${letter}: Question No. ${firstNumber} to ${firstNumber + count - 1} are ${name} of ${marksText(marks)} each.`,
+    );
+  }
+
+  return [...lines, ...extraPoints.map((p) => p.trim()).filter(Boolean)];
 }

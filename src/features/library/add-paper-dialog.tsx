@@ -3,6 +3,7 @@ import type { FormEvent, RefObject } from "react";
 import { TextField } from "@/components/ui/text-field";
 import {
   exams,
+  formatFor,
   type CategoryId,
   type ExamClass,
   type ExamId,
@@ -32,6 +33,9 @@ export function AddPaperDialog({
     (paper) => exams[paper.examId].category === category,
   ).length;
 
+  let next = count + 1;
+  while (papers.some(({ name }) => name === `Unit Test ${next}`)) next++;
+
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
@@ -46,7 +50,11 @@ export function AddPaperDialog({
       examId,
       // A unit test is known by its own name, such as "Unit Test 2".
       examName:
-        category === "unit" ? `${name} (2026-27)` : exams[examId].examName,
+        category === "main"
+          ? exams[examId].examName
+          : formatFor(examClass, examId) === "main"
+            ? `${name} (2026-27)`
+            : `${name}: Session 2026-27`,
     });
     form.reset();
     ref.current?.close();
@@ -75,7 +83,7 @@ export function AddPaperDialog({
           // Spaces alone are not a name.
           pattern=".*\S.*"
           defaultValue={
-            category === "unit" ? `Unit Test ${count + 1}` : undefined
+            category === "unit" ? `Unit Test ${next}` : undefined
           }
           placeholder={category === "main" ? "Half Yearly – Set B" : undefined}
         />

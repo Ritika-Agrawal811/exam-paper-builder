@@ -62,6 +62,17 @@ export const useStoredText = (key: string) =>
     () => null,
   );
 
+/** Erases saved work for good. */
+export function removeSaved(keys: string[]) {
+  try {
+    keys.forEach((key) => window.localStorage.removeItem(key));
+  } catch {
+    // Blocked storage holds nothing to erase.
+  }
+  keys.forEach((key) => failedKeys.delete(key));
+  listeners.forEach((listener) => listener());
+}
+
 /** True while the latest changes could not be saved. */
 export const useSaveFailed = () =>
   useSyncExternalStore(

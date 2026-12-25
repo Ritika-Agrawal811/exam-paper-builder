@@ -13,6 +13,8 @@ type QuestionContentProps = {
   question: Question;
   questionStyle: CSSProperties;
   bodyStyle: CSSProperties;
+  /** Saves room: options close under their question, map places in one row. */
+  tight?: boolean;
 };
 
 /** The two columns of a "match the following" question. Spacing follows the font size. */
@@ -53,6 +55,7 @@ export function QuestionContent({
   question,
   questionStyle,
   bodyStyle,
+  tight = false,
 }: QuestionContentProps) {
   const { kind, text, assertion, reason, passage, image } = question;
   const { statements, options, places, pairs, parts, alternative } =
@@ -94,7 +97,7 @@ export function QuestionContent({
         )}
 
         {options.length > 0 && (
-          <div className="mt-[2.5cqw]">
+          <div className={tight ? "" : "mt-[2.5cqw]"}>
             {kind === "mcq-match" && <p style={questionStyle}>Options</p>}
             {/* Filled column by column, so (a) and (b) sit above each other. */}
             <ol
@@ -113,11 +116,15 @@ export function QuestionContent({
           </div>
         )}
 
-        {places.map((place, i) => (
-          <p key={i}>
-            {romanLabel(i)} {place}
-          </p>
-        ))}
+        {places.length > 0 && (
+          <ol className={tight ? "flex flex-wrap gap-x-[3cqw]" : ""}>
+            {places.map((place, i) => (
+              <li key={i}>
+                {tight ? optionLabel(i) : romanLabel(i)} {place}
+              </li>
+            ))}
+          </ol>
+        )}
 
         {parts.length > 0 && (
           <ol className="mt-[2cqw]">

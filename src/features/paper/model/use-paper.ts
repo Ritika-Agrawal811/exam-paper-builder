@@ -2,13 +2,12 @@ import { useState } from "react";
 
 import {
   buildInstructions,
-  defaultInstructions,
+  buildSectionedInstructions,
   namedSections,
 } from "@/features/paper/model/instructions";
-import { defaultLetterhead } from "@/features/paper/model/letterhead";
+import type { PaperFormat } from "@/features/paper/model/formats";
 import type { PaperData } from "@/features/paper/model/paper";
 import { defaultPaperStyle } from "@/features/paper/model/paper-style";
-import { defaultQuestions } from "@/features/paper/model/questions";
 import { useSavedState } from "@/lib/saved-state";
 
 /**
@@ -19,9 +18,10 @@ export function usePaper(
   storageKey: string,
   classNumeral: string,
   examName: string,
+  format: PaperFormat,
 ) {
   // Held, because useSavedState compares against this very object.
-  const [newLetterhead] = useState(() => ({ ...defaultLetterhead, examName }));
+  const [newLetterhead] = useState(() => ({ ...format.letterhead, examName }));
   const [paperStyle, setPaperStyle] = useSavedState(
     `${storageKey}:style`,
     defaultPaperStyle,
@@ -32,27 +32,36 @@ export function usePaper(
   );
   const [instructions, setInstructions] = useSavedState(
     `${storageKey}:instructions`,
-    defaultInstructions,
+    format.instructions,
   );
   const [questions, setQuestions] = useSavedState(
     `${storageKey}:questions`,
-    defaultQuestions,
+    format.questions,
   );
 
   // Archived questions are not printed, so they take no number.
   const printed = (id: string) =>
     (questions[id] ?? []).filter((question) => !question.archived);
 
+  const { layout } = format;
+
+  // A sectioned paper announces its numbering, so an unfilled section holds the
+  // numbers planned for it.
+  const counted = namedSections(instructions.sections).map((section) => ({
+    ...section,
+    questions: printed(section.id),
+    count:
+      printed(section.id).length ||
+      (layout === "sectioned" ? Number(section.questionCount) || 0 : 0),
+  }));
+
   // Question numbers run on from one section to the next.
-  const sections = namedSections(instructions.sections).map(
-    (section, index, all) => ({
-      ...section,
-      questions: printed(section.id),
-      firstNumber: all
-        .slice(0, index)
-        .reduce((total, { id }) => total + printed(id).length, 1),
-    }),
-  );
+  const sections = counted.map((section, index) => ({
+    ...section,
+    firstNumber: counted
+      .slice(0, index)
+      .reduce((total, { count }) => total + count, 1),
+  }));
 
   const archived = sections
     .map(({ id, letter, name }) => ({
@@ -67,7 +76,11 @@ export function usePaper(
   const paper: PaperData = {
     letterhead,
     classNumeral,
-    instructions: buildInstructions(instructions),
+    layout,
+    instructions:
+      layout === "table"
+        ? buildInstructions(instructions)
+        : buildSectionedInstructions(sections, instructions.extraPoints),
     paperStyle,
     sections,
   };

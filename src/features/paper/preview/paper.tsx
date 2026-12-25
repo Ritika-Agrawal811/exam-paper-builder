@@ -10,6 +10,7 @@ import {
 } from "@/features/paper/model/paper-style";
 import { editable, type PaperTarget } from "@/features/paper/preview/paper-target";
 import { QuestionTable } from "@/features/paper/preview/question-table";
+import { SectionedBody } from "@/features/paper/preview/sectioned-body";
 
 // A4 width, used to convert real units into a share of the page's width.
 const PAGE_WIDTH_MM = 210;
@@ -20,6 +21,7 @@ const PAGE_WIDTH_PT = 595;
  * Sizes are in cqw so the whole page scales together.
  */
 export function Paper({
+  layout,
   letterhead,
   classNumeral,
   instructions,
@@ -46,6 +48,9 @@ export function Paper({
 
   const padding = (side: MarginSide) =>
     `${(marginMm(paperStyle, side) / PAGE_WIDTH_MM) * 100}cqw`;
+
+  const sectioned = layout === "sectioned";
+  const Body = sectioned ? SectionedBody : QuestionTable;
 
   function textStyle(part: TextPart) {
     const { bold, italic, underline } = paperStyle.text[part];
@@ -88,16 +93,23 @@ export function Paper({
               className="mx-auto mb-[1cqw] size-[12cqw] object-contain"
             />
           )}
-          <h2 style={textStyle("schoolName")}>{schoolName}</h2>
+          <h2
+            style={textStyle("schoolName")}
+            className={sectioned ? "underline" : undefined}
+          >
+            {schoolName}
+          </h2>
           <div style={textStyle("examDetails")}>
-            <p>{examName}</p>
+            <p className={sectioned ? "underline" : undefined}>{examName}</p>
+            {sectioned && <p>Grade: {classNumeral}</p>}
             {subject && (
               <p>
-                Sub-{subject}
+                {sectioned ? "Subject: " : "Sub-"}
+                {subject}
                 {subjectCode && ` (${subjectCode})`}
               </p>
             )}
-            <p>Class-{classNumeral}</p>
+            {!sectioned && <p>Class-{classNumeral}</p>}
           </div>
           {set && <p style={textStyle("set")}>Set-{set}</p>}
         </header>
@@ -121,13 +133,13 @@ export function Paper({
             )}
           >
             <h3 style={textStyle("instructionsHeading")}>
-              General Instructions:
+              {sectioned ? "General instructions" : "General Instructions:"}
             </h3>
             <ul style={textStyle("instructions")}>
               {instructions.map((line, index) => (
                 <li key={index} className="flex break-inside-avoid">
                   <span aria-hidden className="w-[1.1em] shrink-0">
-                    ➢
+                    {sectioned ? "•" : "➢"}
                   </span>
                   <span className="min-w-0 flex-1">{line}</span>
                 </li>
@@ -137,7 +149,7 @@ export function Paper({
         )}
 
         {sections.length > 0 && (
-          <QuestionTable
+          <Body
             sections={sections}
             headingStyle={textStyle("sectionHeading")}
             questionStyle={textStyle("question")}

@@ -13,6 +13,7 @@ import {
 import { textBuilders, twips } from "@/features/paper/export/word/blocks";
 import { headingContent } from "@/features/paper/export/word/heading";
 import { questionRows } from "@/features/paper/export/word/question-table";
+import { sectionedContent } from "@/features/paper/export/word/sectioned-body";
 import type { PaperData } from "@/features/paper/model/paper";
 import {
   marginMm,
@@ -40,9 +41,15 @@ export async function createWordFile(paper: PaperData): Promise<Blob> {
 
   const builders = textBuilders(paperStyle);
   const heading = await headingContent(paper, builders, contentWidth);
-  const rows = await questionRows(sections, builders, columns);
+  const sectioned = paper.layout === "sectioned";
+  const rows = sectioned
+    ? []
+    : await questionRows(sections, builders, columns);
 
   const body = [...heading];
+  if (sectioned) {
+    body.push(...(await sectionedContent(sections, builders, contentWidth)));
+  }
   if (rows.length > 0) {
     body.push(
       new Paragraph({}),
@@ -68,7 +75,7 @@ export async function createWordFile(paper: PaperData): Promise<Blob> {
             {
               level: 0,
               format: LevelFormat.BULLET,
-              text: "➢",
+              text: sectioned ? "•" : "➢",
               alignment: AlignmentType.LEFT,
               style: {
                 paragraph: {

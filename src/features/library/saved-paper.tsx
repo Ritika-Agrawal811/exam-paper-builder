@@ -1,6 +1,6 @@
 "use client";
 
-import type { ExamClass } from "@/config/classes";
+import { formatFor, type ExamClass } from "@/config/classes";
 import {
   defaultFileName,
   paperListKey,
@@ -8,6 +8,7 @@ import {
   startingPapers,
   type PaperEntry,
 } from "@/features/library/papers";
+import { paperFormats } from "@/features/paper/model/formats";
 import { PaperWorkspace } from "@/features/paper/workspace/paper-workspace";
 import { useIsBrowser, useStoredText } from "@/lib/saved-state";
 
@@ -55,6 +56,7 @@ export function SavedPaper({ examClass, paperId }: SavedPaperProps) {
         classId={examClass.id}
         classNumeral={examClass.numeral}
         examName={paper.examName}
+        format={paperFormats[formatFor(examClass, paper.examId)]}
         defaultFileName={defaultFileName(examClass.title, paper.name)}
       />
     </>

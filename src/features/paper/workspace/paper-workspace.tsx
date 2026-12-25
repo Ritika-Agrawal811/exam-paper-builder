@@ -6,6 +6,7 @@ import { ArchivePanel } from "@/features/paper/editor/archive-panel";
 import { InstructionsForm } from "@/features/paper/editor/instructions-form";
 import { LetterheadForm } from "@/features/paper/editor/letterhead-form";
 import { QuestionsForm } from "@/features/paper/editor/questions/questions-form";
+import { SectionedInstructionsForm } from "@/features/paper/editor/sectioned-instructions-form";
 import { SectionsPanel } from "@/features/paper/editor/sections-panel";
 import { StylePanel } from "@/features/paper/editor/style-panel";
 import { DownloadMenu } from "@/features/paper/export/download-menu";
@@ -17,6 +18,7 @@ import {
   restoreQuestion,
   setSectionQuestions,
 } from "@/features/paper/model/question-operations";
+import type { PaperFormat } from "@/features/paper/model/formats";
 import { usePaper } from "@/features/paper/model/use-paper";
 import { Paper } from "@/features/paper/preview/paper";
 import type { PaperTarget } from "@/features/paper/preview/paper-target";
@@ -38,6 +40,8 @@ type PaperWorkspaceProps = {
   examName: string;
   /** Names the downloads until the paper is given another name. */
   defaultFileName: string;
+  /** The pattern the paper follows. */
+  format: PaperFormat;
 };
 
 export function PaperWorkspace(props: PaperWorkspaceProps) {
@@ -54,6 +58,7 @@ function Workspace({
   classNumeral,
   examName,
   defaultFileName,
+  format,
 }: PaperWorkspaceProps) {
   const {
     paper,
@@ -66,7 +71,7 @@ function Workspace({
     setInstructions,
     questions,
     setQuestions,
-  } = usePaper(storageKey, classNumeral, examName);
+  } = usePaper(storageKey, classNumeral, examName, format);
   const saveFailed = useSaveFailed();
   const [customFileName, setCustomFileName] = useSavedState(
     `${storageKey}:file-name`,
@@ -110,7 +115,15 @@ function Workspace({
           <LetterheadForm value={letterhead} onChange={setLetterhead} />
         }
         instructionsForm={
-          <InstructionsForm value={instructions} onChange={setInstructions} />
+          format.layout === "table" ? (
+            <InstructionsForm value={instructions} onChange={setInstructions} />
+          ) : (
+            <SectionedInstructionsForm
+              value={instructions}
+              onChange={setInstructions}
+              defaults={format.instructions}
+            />
+          )
         }
       />
     ),

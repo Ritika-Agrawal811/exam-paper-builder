@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 import {
   buildInstructions,
   defaultInstructions,
@@ -13,14 +15,20 @@ import { useSavedState } from "@/lib/saved-state";
  * One paper's saved work and what is derived from it. Every paper needs its own
  * storage key.
  */
-export function usePaper(storageKey: string, classNumeral: string) {
+export function usePaper(
+  storageKey: string,
+  classNumeral: string,
+  examName: string,
+) {
+  // Held, because useSavedState compares against this very object.
+  const [newLetterhead] = useState(() => ({ ...defaultLetterhead, examName }));
   const [paperStyle, setPaperStyle] = useSavedState(
     `${storageKey}:style`,
     defaultPaperStyle,
   );
   const [letterhead, setLetterhead] = useSavedState(
     `${storageKey}:letterhead`,
-    defaultLetterhead,
+    newLetterhead,
   );
   const [instructions, setInstructions] = useSavedState(
     `${storageKey}:instructions`,

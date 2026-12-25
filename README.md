@@ -30,8 +30,9 @@ src/
     layout/            Header and footer
     landing/           Landing page sections
     ui/                Generic reusable inputs and controls
-  config/              App-wide constants (name, classes)
+  config/              App name; classes and the exams each one has
   lib/                 Browser storage and ids
+  features/library/    The landing page's list of papers, and adding to it
   features/paper/      Everything about one exam paper
     model/             Data, defaults and rules; no UI
     workspace/         The class page: tabs and how the parts fit together
@@ -42,5 +43,5 @@ src/
 ```
 
 `model/` imports nothing from the other folders. The saved work of a paper is
-held by `usePaper(storageKey, classNumeral)`, so each paper needs its own key.
+held by `usePaper`, so each paper needs its own key (`paperStorageKey`).
 Changing an existing key hides the work already saved under it.

@@ -1,13 +1,10 @@
-import type { Letterhead } from "@/features/paper/model/letterhead";
-
-/** For example "Class-IX-Social-Science-Set-A". */
-export function paperFileName(letterhead: Letterhead, classNumeral: string) {
-  const { subject, set } = letterhead;
-
-  return ["Class", classNumeral, subject, set && `Set ${set}`]
-    .filter(Boolean)
-    .join(" ")
+/**
+ * Makes typed text safe as a download's name, without its extension. Empty when
+ * nothing usable is left.
+ */
+export const toFileName = (text: string) =>
+  text
     .replace(/[\\/:*?"<>|]+/g, "")
     .trim()
+    .replace(/\.(pdf|docx)$/i, "")
     .replace(/\s+/g, "-");
-}

@@ -9,7 +9,6 @@ import { QuestionsForm } from "@/features/paper/editor/questions/questions-form"
 import { SectionsPanel } from "@/features/paper/editor/sections-panel";
 import { StylePanel } from "@/features/paper/editor/style-panel";
 import { DownloadMenu } from "@/features/paper/export/download-menu";
-import { paperFileName } from "@/features/paper/export/file-name";
 import { PrintPaper } from "@/features/paper/export/print-paper";
 import { ImportDialog } from "@/features/paper/import/import-dialog";
 import {
@@ -21,17 +20,24 @@ import {
 import { usePaper } from "@/features/paper/model/use-paper";
 import { Paper } from "@/features/paper/preview/paper";
 import type { PaperTarget } from "@/features/paper/preview/paper-target";
+import { FileNameField } from "@/features/paper/workspace/file-name-field";
 import { showEditor } from "@/features/paper/workspace/show-editor";
 import {
   tabs,
   WorkspaceTabs,
   type TabId,
 } from "@/features/paper/workspace/workspace-tabs";
-import { useIsBrowser, useSaveFailed } from "@/lib/saved-state";
+import { useIsBrowser, useSavedState, useSaveFailed } from "@/lib/saved-state";
 
 type PaperWorkspaceProps = {
+  /** Where this paper's work is saved. */
+  storageKey: string;
   classId: string;
   classNumeral: string;
+  /** Printed in the letterhead until it is edited. */
+  examName: string;
+  /** Names the downloads until the paper is given another name. */
+  defaultFileName: string;
 };
 
 export function PaperWorkspace(props: PaperWorkspaceProps) {
@@ -42,8 +48,13 @@ export function PaperWorkspace(props: PaperWorkspaceProps) {
   return <Workspace {...props} />;
 }
 
-function Workspace({ classId, classNumeral }: PaperWorkspaceProps) {
-  // Each class has its own saved paper.
+function Workspace({
+  storageKey,
+  classId,
+  classNumeral,
+  examName,
+  defaultFileName,
+}: PaperWorkspaceProps) {
   const {
     paper,
     archived,
@@ -55,8 +66,13 @@ function Workspace({ classId, classNumeral }: PaperWorkspaceProps) {
     setInstructions,
     questions,
     setQuestions,
-  } = usePaper(`exam-paper:v1:${classId}`, classNumeral);
+  } = usePaper(storageKey, classNumeral, examName);
   const saveFailed = useSaveFailed();
+  const [customFileName, setCustomFileName] = useSavedState(
+    `${storageKey}:file-name`,
+    "",
+  );
+  const fileName = customFileName || defaultFileName;
   const [activeTab, setActiveTab] = useState<TabId>("sections");
   const [sectionItem, setSectionItem] = useState("letterhead");
   const { sections } = paper;
@@ -121,10 +137,7 @@ function Workspace({ classId, classNumeral }: PaperWorkspaceProps) {
 
   return (
     <>
-      <PrintPaper
-        {...paper}
-        fileName={paperFileName(letterhead, classNumeral)}
-      />
+      <PrintPaper {...paper} fileName={fileName} />
       {saveFailed && (
         <p
           role="alert"
@@ -134,6 +147,9 @@ function Workspace({ classId, classNumeral }: PaperWorkspaceProps) {
           Browser storage may be full or blocked. Try smaller images.
         </p>
       )}
+      <div className="mb-4">
+        <FileNameField value={fileName} onChange={setCustomFileName} />
+      </div>
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-foreground/10 pb-3">
         <WorkspaceTabs activeTab={activeTab} onSelect={setActiveTab} />
         <div className="ml-auto flex gap-2">
@@ -145,7 +161,7 @@ function Workspace({ classId, classNumeral }: PaperWorkspaceProps) {
               setQuestions((all) => importQuestions(all, imported, mode))
             }
           />
-          <DownloadMenu paper={paper} />
+          <DownloadMenu paper={paper} fileName={fileName} />
         </div>
       </div>
 

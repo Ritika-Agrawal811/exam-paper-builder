@@ -1,7 +1,6 @@
 import { ChevronDown, Download, FileText, FileType } from "lucide-react";
 import { useState } from "react";
 
-import { paperFileName } from "@/features/paper/export/file-name";
 import type { PaperData } from "@/features/paper/model/paper";
 
 const formats = [
@@ -11,18 +10,24 @@ const formats = [
 
 type Format = (typeof formats)[number]["id"];
 
-async function downloadWord(paper: PaperData) {
+async function downloadWord(paper: PaperData, fileName: string) {
   // Loaded on demand, since it is large and only needed here.
   const { createWordFile } = await import("@/features/paper/export/word/create-word-file");
   const url = URL.createObjectURL(await createWordFile(paper));
   const link = document.createElement("a");
   link.href = url;
-  link.download = `${paperFileName(paper.letterhead, paper.classNumeral)}.docx`;
+  link.download = `${fileName}.docx`;
   link.click();
   URL.revokeObjectURL(url);
 }
 
-export function DownloadMenu({ paper }: { paper: PaperData }) {
+type DownloadMenuProps = {
+  paper: PaperData;
+  /** Without the extension. PDF printing takes it from PrintPaper. */
+  fileName: string;
+};
+
+export function DownloadMenu({ paper, fileName }: DownloadMenuProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [message, setMessage] = useState("");
 
@@ -38,7 +43,7 @@ export function DownloadMenu({ paper }: { paper: PaperData }) {
 
     setMessage("Preparing the Word document…");
     try {
-      await downloadWord(paper);
+      await downloadWord(paper, fileName);
       setMessage("");
     } catch (error) {
       console.error(error);

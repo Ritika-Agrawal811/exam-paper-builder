@@ -45,6 +45,23 @@ export function useSavedState<T>(key: string, fallback: T) {
   return [value, setValue] as const;
 }
 
+/**
+ * The raw text saved under a key, for showing work without changing it. Null
+ * when there is none, and on the server.
+ */
+export const useStoredText = (key: string) =>
+  useSyncExternalStore(
+    subscribe,
+    () => {
+      try {
+        return window.localStorage.getItem(key);
+      } catch {
+        return null;
+      }
+    },
+    () => null,
+  );
+
 /** True while the latest changes could not be saved. */
 export const useSaveFailed = () =>
   useSyncExternalStore(

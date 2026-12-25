@@ -22,3 +22,26 @@ body {
   background: var(--background);
   color: var(--foreground);
 }
+
+/* While an exam paper is being printed, print that and nothing else. */
+#print-root {
+  display: none;
+}
+
+@media print {
+  html:has(#print-root),
+  body:has(#print-root) {
+    display: block;
+    height: auto;
+    min-height: 0;
+    background: white;
+  }
+
+  body:has(#print-root) > :not(#print-root) {
+    display: none !important;
+  }
+
+  #print-root {
+    display: block;
+  }
+}

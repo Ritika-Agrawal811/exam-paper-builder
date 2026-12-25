@@ -29,6 +29,18 @@ src/
   components/
     layout/            Header and footer
     landing/           Landing page sections
-    ui/                Generic reusable primitives
-  config/              App-wide constants (name, description)
+    ui/                Generic reusable inputs and controls
+  config/              App-wide constants (name, classes)
+  lib/                 Browser storage and ids
+  features/paper/      Everything about one exam paper
+    model/             Data, defaults and rules; no UI
+    workspace/         The class page: tabs and how the parts fit together
+    editor/            Forms for letterhead, instructions, style and questions
+    preview/           The paper as shown on screen and printed
+    export/            Download menu, PDF printing and Word
+    import/            Question import from JSON (see docs/README.md)
 ```
+
+`model/` imports nothing from the other folders. The saved work of a paper is
+held by `usePaper(storageKey, classNumeral)`, so each paper needs its own key.
+Changing an existing key hides the work already saved under it.

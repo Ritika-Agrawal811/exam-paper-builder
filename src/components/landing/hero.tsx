@@ -1,5 +1,6 @@
 import { FilePenLine } from "lucide-react";
 
+import { ClassCardGrid } from "@/components/landing/class-card-grid";
 import { Container } from "@/components/ui/container";
 import { siteConfig } from "@/config/site";
 
@@ -14,6 +15,7 @@ export function Hero() {
         <p className="mt-4 max-w-xl text-pretty text-base text-foreground/70 sm:text-lg">
           {siteConfig.description}
         </p>
+        <ClassCardGrid />
       </Container>
     </section>
   );

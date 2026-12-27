@@ -2,9 +2,13 @@
 
 Create, format and export exam papers effortlessly.
 
-Built with Next.js (App Router), TypeScript (strict), Tailwind CSS and Lucide React.
+Pick a class, fill in a paper's letterhead, instructions and questions, check the
+preview, and download it as a Word document or PDF. Everything is saved in the
+browser: there is no database, server API or sign-in.
 
 ## Getting started
+
+Needs Node.js 20.9 or newer.
 
 ```bash
 npm install
@@ -13,39 +17,26 @@ npm run dev        # http://localhost:3000
 
 ## Scripts
 
-| Command             | Purpose                  |
-| ------------------- | ------------------------ |
-| `npm run dev`       | Development server       |
-| `npm run build`     | Production build         |
+| Command             | Purpose                    |
+| ------------------- | -------------------------- |
+| `npm run dev`       | Development server         |
+| `npm run build`     | Production build           |
 | `npm start`         | Serve the production build |
-| `npm run lint`      | ESLint                   |
-| `npm run typecheck` | Route types and `tsc`    |
+| `npm run lint`      | ESLint                     |
+| `npm run typecheck` | Route types and `tsc`      |
 
-## Structure
+## Built with
 
-```
-src/
-  app/                 Routes, root layout, global styles
-  components/
-    layout/            Header and footer
-    landing/           Landing page sections
-    ui/                Generic reusable inputs and controls
-  config/              App name; classes and the exams each one has
-  lib/                 Browser storage and ids
-  features/library/    The landing page's list of papers, and adding to it
-  features/paper/      Everything about one exam paper
-    model/             Data, defaults and rules; no UI
-    workspace/         The class page: tabs and how the parts fit together
-    editor/            Forms for letterhead, instructions, style and questions
-    preview/           The paper as shown on screen and printed
-    export/            Download menu, PDF printing and Word
-    import/            Question import from JSON (see docs/README.md)
-```
+Next.js (App Router), React, TypeScript (strict), Tailwind CSS, Lucide icons and
+[`docx`](https://www.npmjs.com/package/docx) for Word files.
 
-Paper patterns are listed in `features/paper/model/formats.ts`: `main` (one ruled
-table) and `periodic-test` (class 9 unit tests, set out section by section).
-`config/classes.ts` says which class uses which.
+## Documentation
 
-`model/` imports nothing from the other folders. The saved work of a paper is
-held by `usePaper`, so each paper needs its own key (`paperStorageKey`).
-Changing an existing key hides the work already saved under it.
+- [docs/PROJECT.md](docs/PROJECT.md): what the app does and how it is put together
+- [docs/README.md](docs/README.md): the JSON format for importing questions
+- [AGENTS.md](AGENTS.md): conventions for anyone, person or agent, changing the code
+
+## Your work is stored in this browser
+
+Papers live in the browser's `localStorage`. Clearing site data erases them, and
+they do not follow you to another browser or computer.

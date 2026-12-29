@@ -3,8 +3,8 @@
 Create, format and export exam papers effortlessly.
 
 Pick a class, fill in a paper's letterhead, instructions and questions, check the
-preview, and download it as a Word document or PDF. Everything is saved in the
-browser: there is no database, server API or sign-in.
+preview, and download it as a Word document or PDF. **Save** keeps each paper as a
+JSON file in [saved-paper/](saved-paper/). There is no database or sign-in.
 
 ## Getting started
 
@@ -33,10 +33,16 @@ Next.js (App Router), React, TypeScript (strict), Tailwind CSS, Lucide icons and
 ## Documentation
 
 - [docs/PROJECT.md](docs/PROJECT.md): what the app does and how it is put together
-- [docs/README.md](docs/README.md): the JSON format for importing questions
+- [docs/README.md](docs/README.md): the JSON formats for importing questions and for saved papers
 - [AGENTS.md](AGENTS.md): conventions for anyone, person or agent, changing the code
 
-## Your work is stored in this browser
+## Where your work is kept
 
-Papers live in the browser's `localStorage`. Clearing site data erases them, and
-they do not follow you to another browser or computer.
+Press **Save** to write a paper to `saved-paper/class-<number>/<exam>/`, named like
+its PDF. Back up or move that folder to keep your papers.
+
+Until you press Save, edits are only in the browser's `localStorage`: clearing
+site data erases them.
+
+Run the app on your own computer. Saving does not work on serverless hosting, and
+anyone who can reach the running app can change the files.

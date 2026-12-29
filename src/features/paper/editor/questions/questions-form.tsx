@@ -18,6 +18,7 @@ type QuestionsFormProps = {
   /** Marks per question type, from General Instructions. */
   types: Instructions["types"];
   onChange: (questions: Question[]) => void;
+  onPreview: (questionId: string) => void;
 };
 
 export function QuestionsForm({
@@ -25,6 +26,7 @@ export function QuestionsForm({
   firstNumber,
   types,
   onChange,
+  onPreview,
 }: QuestionsFormProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   // A question that was just added opens, ready to be filled in.
@@ -59,6 +61,7 @@ export function QuestionsForm({
           number={firstNumber + index}
           defaultOpen={question.id === addedId}
           onChange={(changes) => update(question.id, changes)}
+          onPreview={() => onPreview(question.id)}
           onArchive={() => update(question.id, { archived: true })}
           onRemove={() => remove(question.id)}
         />

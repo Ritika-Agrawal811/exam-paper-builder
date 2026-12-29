@@ -71,7 +71,7 @@ export function QuestionTable({
               <td style={questionStyle} className={`${cell} text-center`}>
                 {section.firstNumber + index}
               </td>
-              <td className={`${cell} px-[2cqw] pb-[2cqw]`}>
+              <td className={`${cell} px-[1.4cqw] pb-[1.2cqw]`}>
                 <QuestionContent
                   question={question}
                   questionStyle={

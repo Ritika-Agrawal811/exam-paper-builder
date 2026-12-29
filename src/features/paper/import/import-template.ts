@@ -7,6 +7,22 @@ const examples = [
     "optionsPerRow": 2
   },
   {
+    "type": "mcq-sequence",
+    "question": "Identify the correct option to fill the empty boxes in the sequence below.",
+    "tableHeaders": ["Ecosystem", "Primary Threat", "Conservation Measure"],
+    "tableRows": [
+      ["Coral Reef", "?", "Marine protected areas and reducing CO2 emissions"],
+      ["Mangrove Forest", "Coastal development and deforestation", "?"]
+    ],
+    "options": [
+      "Ocean warming and acidification; Reducing global CO2 emissions and restoring coral reefs",
+      "Overfishing; Banning all marine fishing permanently",
+      "Desertification; Afforestation of inland forests",
+      "El Niño; Constructing coastal seawalls"
+    ],
+    "optionsPerRow": 1
+  },
+  {
     "type": "mcq-statements",
     "question": "Identify the facts about the town planning of the Harappan civilization.",
     "statements": [
@@ -42,6 +58,14 @@ const examples = [
     "optionsPerRow": 2
   },
   {
+    "type": "mcq-correct-pair",
+    "question": "Which of the following pairs is CORRECTLY matched?",
+    "pairs": [
+      { "a": "Phytoplankton", "b": "Large marine mammals that migrate between polar and tropical waters" },
+      { "a": "Mangroves", "b": "Salt-tolerant coastal forests that protect shorelines from erosion and provide nursery habitat for fish" }
+    ]
+  },
+  {
     "type": "mcq-image",
     "question": "Identify the image and choose the correct option.",
     "options": ["Great Bath", "Granary", "Dockyard", "Citadel"],
@@ -60,6 +84,7 @@ const examples = [
   },
   {
     "type": "case",
+    "passageTitle": "The Great Bath",
     "passage": "The Great Bath is one of the best known structures of Mohenjo-daro...",
     "subQuestions": [
       { "question": "Where is the Great Bath located?", "marks": 1 },

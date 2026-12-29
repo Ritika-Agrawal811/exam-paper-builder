@@ -7,9 +7,11 @@ export const questionGroups = [
     heading: "Multiple choice (MCQ)",
     kinds: [
       { id: "mcq-simple", label: "Simple options", type: "mcq" },
+      { id: "mcq-sequence", label: "Complete the table", type: "mcq" },
       { id: "mcq-statements", label: "Statement based", type: "mcq" },
       { id: "mcq-reasoning", label: "Assertion and reasoning", type: "mcq" },
       { id: "mcq-match", label: "Match the following", type: "mcq" },
+      { id: "mcq-correct-pair", label: "Identify correct pair", type: "mcq" },
       { id: "mcq-image", label: "Identify the image", type: "mcq" },
     ],
   },
@@ -48,6 +50,10 @@ export const questionGroups = [
 
 export type QuestionKind = (typeof questionGroups)[number]["kinds"][number]["id"];
 
+export type QuestionTableRow = [string, string, string];
+
+export const blankQuestionTableRow = (): QuestionTableRow => ["", "", ""];
+
 /** For example "Short answer: With a choice (OR)". */
 export function kindName(kind: QuestionKind) {
   for (const { heading, kinds } of questionGroups) {
@@ -75,9 +81,14 @@ export type Question = {
   reason: string;
   /** Rows of the two columns to be matched. */
   pairs: { left: string; right: string }[];
+  /** Three-column table for an MCQ, optional for older saved questions. */
+  tableHeaders?: QuestionTableRow;
+  tableRows?: QuestionTableRow[];
   /** A data URL. */
   image: string;
   alternative: string;
+  /** Optional heading printed above a case study passage. */
+  passageTitle?: string;
   passage: string;
   /** Sub questions of a case study or map question. */
   parts: { text: string; marks: string }[];
@@ -96,6 +107,23 @@ export const optionLabel = (index: number) =>
 
 export const romanLabel = (index: number) =>
   `(${["i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"][index] ?? index + 1})`;
+
+export function pairLabel(index: number) {
+  const numerals: [number, string][] = [
+    [1000, "m"], [900, "cm"], [500, "d"], [400, "cd"],
+    [100, "c"], [90, "xc"], [50, "l"], [40, "xl"],
+    [10, "x"], [9, "ix"], [5, "v"], [4, "iv"], [1, "i"],
+  ];
+  let value = index + 1;
+  let label = "";
+  for (const [amount, numeral] of numerals) {
+    while (value >= amount) {
+      label += numeral;
+      value -= amount;
+    }
+  }
+  return `${label})`;
+}
 
 /** Whether the marks come from the sub questions, not from the marks field. */
 export const isMarkedByParts = ({ kind, parts }: Question) =>
@@ -157,24 +185,31 @@ export function createQuestion(kind: QuestionKind, marks: string): Question {
     marks,
     archived: false,
     statements: [],
-    options: kind.startsWith("mcq") ? blanks(4) : [],
+    options: kind.startsWith("mcq") && kind !== "mcq-correct-pair" ? blanks(4) : [],
     assertion: "",
     reason: "",
     pairs: [],
     image: "",
     alternative: "",
+    passageTitle: "",
     passage: "",
     parts: [],
     places: [],
   };
 
   switch (kind) {
+    case "mcq-sequence":
+      return {
+        ...question,
+        tableHeaders: blankQuestionTableRow(),
+        tableRows: [blankQuestionTableRow(), blankQuestionTableRow()],
+      };
     case "mcq-statements":
       return { ...question, statements: blanks(4) };
     case "mcq-reasoning":
       return {
         ...question,
-        text: "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+        text: "Two statements are given below — Assertion (A) and Reason (R). Read both and choose the correct option:",
         options: [
           "Both A and R are true and R is the correct explanation of A.",
           "Both A and R are true but R is not the correct explanation of A.",
@@ -186,6 +221,11 @@ export function createQuestion(kind: QuestionKind, marks: string): Question {
       return {
         ...question,
         text: "Match the following:",
+        pairs: Array.from({ length: 4 }, () => ({ left: "", right: "" })),
+      };
+    case "mcq-correct-pair":
+      return {
+        ...question,
         pairs: Array.from({ length: 4 }, () => ({ left: "", right: "" })),
       };
     case "mcq-image":

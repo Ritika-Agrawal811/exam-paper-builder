@@ -4,10 +4,16 @@ import {
   buildInstructions,
   buildSectionedInstructions,
   namedSections,
+  type Instructions,
 } from "@/features/paper/model/instructions";
 import type { PaperFormat } from "@/features/paper/model/formats";
+import type { Letterhead } from "@/features/paper/model/letterhead";
 import type { PaperData } from "@/features/paper/model/paper";
-import { defaultPaperStyle } from "@/features/paper/model/paper-style";
+import {
+  defaultPaperStyle,
+  type PaperStyle,
+} from "@/features/paper/model/paper-style";
+import type { QuestionsBySection } from "@/features/paper/model/questions";
 import { useSavedState } from "@/lib/saved-state";
 
 /**
@@ -19,24 +25,35 @@ export function usePaper(
   classNumeral: string,
   examName: string,
   format: PaperFormat,
+  /** What to open with, in place of what the browser holds. */
+  initial: {
+    letterhead: Letterhead;
+    instructions: Instructions;
+    questions: QuestionsBySection;
+    style: PaperStyle;
+  },
 ) {
   // Held, because useSavedState compares against this very object.
   const [newLetterhead] = useState(() => ({ ...format.letterhead, examName }));
   const [paperStyle, setPaperStyle] = useSavedState(
     `${storageKey}:style`,
     defaultPaperStyle,
+    initial.style,
   );
   const [letterhead, setLetterhead] = useSavedState(
     `${storageKey}:letterhead`,
     newLetterhead,
+    initial.letterhead,
   );
   const [instructions, setInstructions] = useSavedState(
     `${storageKey}:instructions`,
     format.instructions,
+    initial.instructions,
   );
   const [questions, setQuestions] = useSavedState(
     `${storageKey}:questions`,
     format.questions,
+    initial.questions,
   );
 
   // Archived questions are not printed, so they take no number.

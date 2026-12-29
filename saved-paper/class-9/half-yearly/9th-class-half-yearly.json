@@ -1,0 +1,1030 @@
+{
+  "classId": "9",
+  "paperId": "half-yearly",
+  "examId": "half-yearly",
+  "name": "Half Yearly",
+  "examName": "Half-Yearly Examination (2026-27)",
+  "version": 1,
+  "savedAt": "2026-12-27T12:26:24.176Z",
+  "content": {
+    "letterhead": {
+      "logo": "",
+      "schoolName": "Sanskar Public School, Gr. Noida West",
+      "examName": "Half-Yearly Examination (2026-27)",
+      "subject": "Social Science",
+      "subjectCode": "087",
+      "set": "A",
+      "timeAllowed": "3 hours",
+      "maximumMarks": "80"
+    },
+    "instructions": {
+      "totalQuestions": "38",
+      "sections": [
+        {
+          "id": "history",
+          "name": "History"
+        },
+        {
+          "id": "geography",
+          "name": "Geography"
+        },
+        {
+          "id": "political-science",
+          "name": "Political Science"
+        },
+        {
+          "id": "economics",
+          "name": "Economics"
+        }
+      ],
+      "marksPerSection": "20",
+      "types": {
+        "mcq": {
+          "enabled": true,
+          "marks": "",
+          "wordLimit": ""
+        },
+        "vsa": {
+          "enabled": true,
+          "marks": "2",
+          "wordLimit": "40"
+        },
+        "sa": {
+          "enabled": true,
+          "marks": "3",
+          "wordLimit": "60"
+        },
+        "la": {
+          "enabled": true,
+          "marks": "5",
+          "wordLimit": "120"
+        },
+        "cbq": {
+          "enabled": true,
+          "marks": "4",
+          "wordLimit": "100"
+        },
+        "map": {
+          "enabled": true,
+          "marks": "5",
+          "wordLimit": ""
+        }
+      },
+      "mapDetails": "two parts- Q9. In Section A-History (2 marks) and Q19. In Section B-Geography (3 marks)",
+      "internalChoice": true,
+      "extraPoints": []
+    },
+    "questions": {
+      "history": [
+        {
+          "id": "my1wq2ev-c2ufge",
+          "kind": "mcq-statements",
+          "text": "Identify the facts about the town planning of harappan civilization",
+          "marks": "1",
+          "archived": false,
+          "statements": [
+            "The upper town was built on a raised ground.",
+            "Most of the buildings were five or six storeyed.",
+            "All the buildings were built of burnt bricks.",
+            "The ruling class lived at lower town"
+          ],
+          "options": [
+            "P and Q",
+            "R and S",
+            "P and R",
+            "Q and S"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my1wq2ew-8u7nr4",
+          "kind": "mcq-match",
+          "text": "Match the following values with their meanings and choose the correct option.",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "(i)-(c), (ii)-(b), (iii)-(a), (iv)-(d)",
+            "(i)-(b), (ii)-(c), (iii)-(a), (iv)-(d)",
+            "(i)-(c), (ii)-(a), (iii)-(b), (iv)-(d)",
+            "(i)-(a), (ii)-(b), (iii)-(c), (iv)-(d)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "Palaeolithic Age",
+              "right": "Hunter-gatherers"
+            },
+            {
+              "left": "Mesolithic Age",
+              "right": "Use of microliths"
+            },
+            {
+              "left": "Neolithic Age",
+              "right": "Beginning of farming"
+            },
+            {
+              "left": "Homo erectus",
+              "right": "Use of Fire"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-8sq7tq",
+          "kind": "mcq-simple",
+          "text": "Gilgamesh: The most popular epic: The Babylon: ?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Hanging Gardens",
+            "Tombs",
+            "Religious bathing place",
+            "Temples"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my1wq2ew-xnn6mb",
+          "kind": "mcq-simple",
+          "text": "Between which two rivers did Mesopotamian civilization flourish?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Indus and Ravi",
+            "Tigris and Euphrates",
+            "Indus and Euphrates",
+            "Tigris and Indus"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my1wq2ew-jcfb8d",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+            "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+            "(A) is correct but (R) is wrong",
+            "(A) is wrong but (R) is correct"
+          ],
+          "assertion": "The Palaeolithic Age is called the Old Stone Age.",
+          "reason": "Humans used polished stone tools during this period",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-zinzqw",
+          "kind": "vsa",
+          "text": "Why was Hammurabi famous in history?",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-o597b5",
+          "kind": "sa-choice",
+          "text": "Describe the town planning and the drainage system of the Indus valley civilization",
+          "marks": "3",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "Differentiate between paleolithic and neolithic age",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-lwt70c",
+          "kind": "sa",
+          "text": "Describe about Ziggurut in ancient Mesopotamian civilization?",
+          "marks": "3",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-xml2la",
+          "kind": "la-choice",
+          "text": "Explain the Great Bath. Where has it been found? What was it used for?",
+          "marks": "5",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "How did the invention of wheel quicken the march of human civilization?",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-8o6hcf",
+          "kind": "map",
+          "text": "Identify place name located over map",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [
+            "Palaeolithic sites located in Madhya Pradesh",
+            "Neolithic sites located in Pakistan"
+          ]
+        }
+      ],
+      "geography": [
+        {
+          "id": "my1wq2ew-1o0fc4",
+          "kind": "mcq-image",
+          "text": "Identify the Image :-",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Umbrella Rock",
+            "Lion Rock",
+            "Tree Rock",
+            "Mushroom rock"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my1wq2ew-oumjyz",
+          "kind": "mcq-simple",
+          "text": "For every 1,000 m rise in altitude, temperature falls by about °C",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "6.3",
+            "6.4",
+            "6.5",
+            "6.6"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my1wq2ew-2lsfbs",
+          "kind": "mcq-match",
+          "text": "Which of the following is correct match?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "(i)-(b), (ii)-(c), (iii)-(a), (iv)-(d)",
+            "(i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)",
+            "(i)-(b), (ii)-(a), (iii)-(d), (iv)-(c)",
+            "(i)-(b), (ii)-(d), (iii)-(c), (iv)-(a)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "Nitrogen",
+              "right": "Helps in plant nutrition"
+            },
+            {
+              "left": "Oxygen",
+              "right": "Essential for respiration"
+            },
+            {
+              "left": "Ozone",
+              "right": "Absorbs ultraviolet rays"
+            },
+            {
+              "left": "Mesosphere",
+              "right": "Coldest one"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-si7i9z",
+          "kind": "vsa",
+          "text": "Describe any two types of weathering",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-0bgzcd",
+          "kind": "sa",
+          "text": "Explain the composition and characteristics of the interior structure of the Earth.",
+          "marks": "3",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-1g1loz",
+          "kind": "la-choice",
+          "text": "Describe structure and composition and structure of atmosphere and explain how each layer support life on earth?",
+          "marks": "5",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "Describe the major seasons of India and explain the climatic condition associated with any two seasons.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-wpjim4",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "In July 2023, after three days of continuous heavy rainfall in a small town in the Himalayan region, a massive landslide occurred. The slope above the town had been cut to construct a new road. Deforestation had also taken place in the area for building houses and hotels. Due to excessive rainfall, water seeped into the soil, making it loose and unstable. Suddenly, a large mass of rock, mud, and debris moved down the slope, destroying several houses and blocking the nearby river. Roads were damaged, electricity supply was disrupted, and many families had to be evacuated to safer places. Experts later stated that both natural factors (heavy rainfall, steep slopes) and human activities (cutting of trees and road construction) contributed to the disaster.",
+          "parts": [
+            {
+              "text": "Evaluate which factor played a more significant role in the disaster: natural factors or human interference. Give reasons for your answer.",
+              "marks": "1"
+            },
+            {
+              "text": "What is the impact of natural disaster mentioned above?",
+              "marks": "1"
+            },
+            {
+              "text": "Suggest sustainable measures that could have prevented or reduced the impact of the landslide",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-rq7b1t",
+          "kind": "map",
+          "text": "Map based question",
+          "marks": "3",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [
+            {
+              "text": "Identify the direction from which the monsoon winds enter the Indian subcontinent as shown on the map.",
+              "marks": "1"
+            },
+            {
+              "text": "Name one region shown on the map that receives very heavy rainfall during the advancing monsoon.",
+              "marks": "1"
+            },
+            {
+              "text": "Explain why western Rajasthan receives scanty rainfall despite the arrival of monsoon winds, as indicated on map",
+              "marks": "1"
+            }
+          ],
+          "places": []
+        }
+      ],
+      "political-science": [
+        {
+          "id": "my1wq2ew-iku9oi",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+            "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+            "(A) is correct but (R) is wrong",
+            "(A) is wrong but (R) is correct"
+          ],
+          "assertion": "Democracy is a perfect system that does not face any problems.",
+          "reason": "All democratic countries face challenges and need constant improvement.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-00baue",
+          "kind": "mcq-simple",
+          "text": "Why are candidates required to declare their income and criminal records",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "To increase government revenue",
+            "To help voters make informed choices",
+            "To punish poor candidates",
+            "To promote party loyalty"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-eak8oh",
+          "kind": "mcq-image",
+          "text": "Identify the national party based on the given symbol",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Bharatiya Janata party",
+            "Indian National Congress",
+            "Aam Aadmi party",
+            "Communist party of India (Marxist)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-77ubcz",
+          "kind": "mcq-simple",
+          "text": "Which action by citizens strengthens democracy the most",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Voting only once in five years",
+            "Obeying laws silently",
+            "Participating in discussions and public debates",
+            "Avoiding political matters"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-pptpto",
+          "kind": "mcq-statements",
+          "text": "Consider the following statement about the FPTP system and Choose the correct option:-",
+          "marks": "1",
+          "archived": false,
+          "statements": [
+            "Statement I: The candidate with the highest votes wins.",
+            "Statement II: The winner must secure 50% + 1 votes.",
+            "Statement III: India uses FPTP for Lok Sabha elections."
+          ],
+          "options": [
+            "Statement I and Statement II are correct",
+            "Statement I and Statement III are correct",
+            "Statement II and Statement III are correct",
+            "Only Statement II is correct"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-6y4fv4",
+          "kind": "mcq-simple",
+          "text": "Who gave the famous definition of democracy as \"Of the people, by the people and for the people\"?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Mahatma Gandhi",
+            "Abraham Lincoln",
+            "Jawaharlal Nehru",
+            "Aristotle"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my1wq2ew-vvggcq",
+          "kind": "vsa",
+          "text": "Explain any two features of democracy.",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-fa3ooc",
+          "kind": "sa",
+          "text": "Compare parliamentary and presidential systems with reference to separation of powers and accountability.",
+          "marks": "3",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-uhp2r9",
+          "kind": "la-choice",
+          "text": "Describe the power and function of the Election commission of India",
+          "marks": "5",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "What is the criteria for recognition of National and state party in India and explain their significance?",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-as6sd4",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "The Election Commission derives its authority from the Constitution of India, which guarantees its independence from the government. This independence is essential to ensure that elections are not influenced by the ruling party or any political pressure. Composition of the Election Commission: The Election Commission of India consists of: One Chief Election Commissioner (CEC), Other Election Commissioners, as decided from time to time. All the Election Commissioners are appointed by the President of India. Once appointed, they enjoy security of tenure, which means they cannot be removed easily. This provision protects them from political interference and enables them to function independently.",
+          "parts": [
+            {
+              "text": "Which body conduct election in India?",
+              "marks": "1"
+            },
+            {
+              "text": "Who appoints the Election Commissioners in India?",
+              "marks": "1"
+            },
+            {
+              "text": "What are two Functions of Election Commission?",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        }
+      ],
+      "economics": [
+        {
+          "id": "my1wq2ew-4otmsj",
+          "kind": "mcq-simple",
+          "text": "India follows which type of economic system?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Socialist",
+            "Capitalist",
+            "Mixed",
+            "traditional"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my1wq2ew-eb3h8d",
+          "kind": "mcq-simple",
+          "text": "Scarcity means:",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Resources are unlimited",
+            "Wants are limited",
+            "Resources are limited",
+            "Goods are free"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my1wq2ew-6aksty",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+            "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+            "(A) is correct but (R) is wrong",
+            "(A) is wrong but (R) is correct"
+          ],
+          "assertion": "Demand and supply decide prices in a market economy.",
+          "reason": "Government fixes all prices in a capitalist system.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-aw1fgf",
+          "kind": "mcq-simple",
+          "text": "Panic buying during emergencies shows that:",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Laws of demand always fail",
+            "Prices become irrelevant",
+            "Human behavior can override economic laws",
+            "Supply increases suddenly"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-b70gsp",
+          "kind": "mcq-match",
+          "text": "Which of the following is the correct match?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "(i)-(b), (ii)-(c), (iii)-(d), (iv)-(a)",
+            "(i)-(c), (ii)-(b), (iii)-(a), (iv)-(d)",
+            "(i)-(d), (ii)-(c), (iii)-(b), (iv)-(a)",
+            "(i)-(b), (ii)-(d), (iii)-(a), (iv)-(c)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "Maximum price fixed by government",
+              "right": "Demand"
+            },
+            {
+              "left": "Willingness and ability to buy",
+              "right": "Supply"
+            },
+            {
+              "left": "Willingness and ability to sell",
+              "right": "Market"
+            },
+            {
+              "left": "Interaction of buyers and sellers",
+              "right": "Price Ceiling"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-05yo6f",
+          "kind": "mcq-simple",
+          "text": "Pollution from a factory affecting nearby residents is an example of:",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "public good",
+            "information asymmetry",
+            "externality",
+            "surplus"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my1wq2ew-7alc81",
+          "kind": "vsa",
+          "text": "How does opportunity cost helps in decision making?",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-ihbyru",
+          "kind": "sa",
+          "text": "What do you understand by market equilibrium ? How is equilibrium price determined?",
+          "marks": "3",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-e017zz",
+          "kind": "la-choice",
+          "text": "How does a mixed economy balance growth and welfare",
+          "marks": "5",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "Discuss the role of economist in solving real life economic problem",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my1wq2ew-6xc5gp",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "Nashik: The average wholesale price of the new kharif onions surged significantly by 55% at Lasalgaon APMC from 2,000 per quintal on Saturday to 3,100 per quintal on Dec 01, 2025. Around 2,400 quintals of the new kharif onions were auctioned on Monday with the minimum wholesale price recorded at 500 per quintal and maximum reaching to 4,300 per quintal. An APMC official said the rapid increase in the average wholesale price is due to a substantial drop in the supply of the crops relative to the market demand. \"There is a rise in demand for export which puts additional pressure on the available stock. A contributing factor is also the buying activity of some firms who are purchasing the new Kharif onions for the purpose of making seeds. The combination of limited arrivals, increased export demand and seed procurement collectively led to the notable rise in the average wholesale onion prices,\" the official said. According to traders, the supply is still low as harvesting has just begun, pushing up the rates sharply. Source: Times of India",
+          "parts": [
+            {
+              "text": "Identify whether the situation is a shortage or surplus. Give one reason from the case.",
+              "marks": "1"
+            },
+            {
+              "text": "Why did prices increased when demand increased? Explain using demand and supply.",
+              "marks": "2"
+            },
+            {
+              "text": "How does perishability affect farmers' selling decisions and market price?",
+              "marks": "1"
+            }
+          ],
+          "places": []
+        }
+      ]
+    },
+    "style": {
+      "font": "times",
+      "margins": {
+        "top": 12.7,
+        "right": 12.7,
+        "bottom": 12.7,
+        "left": 12.7
+      },
+      "text": {
+        "schoolName": {
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "size": 16
+        },
+        "examDetails": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 16
+        },
+        "set": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "timeAndMarks": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "instructionsHeading": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "instructions": {
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "sectionHeading": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 12
+        },
+        "question": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 12
+        },
+        "writtenQuestion": {
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "size": 12
+        },
+        "answers": {
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "size": 12
+        }
+      }
+    },
+    "fileName": ""
+  }
+}

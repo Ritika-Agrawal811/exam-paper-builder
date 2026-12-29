@@ -1,9 +1,10 @@
 import { Download, Upload, X } from "lucide-react";
-import { useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 
 import { FileDropZone } from "@/features/paper/import/file-drop-zone";
 import { ImportModePicker } from "@/features/paper/import/import-mode-picker";
 import { ImportSummary } from "@/features/paper/import/import-summary";
+import { ImportToast } from "@/features/paper/import/import-toast";
 import type { ImportMode } from "@/features/paper/model/question-operations";
 import {
   parseImport,
@@ -36,7 +37,8 @@ export function ImportDialog({
 }: ImportDialogProps) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [selection, setSelection] = useState<Selection | null>(null);
-  const [addedCount, setAddedCount] = useState(0);
+  const [toast, setToast] = useState("");
+  const closeToast = useCallback(() => setToast(""), []);
   const [mode, setMode] = useState<ImportMode>("add");
 
   function downloadTemplate() {
@@ -56,21 +58,23 @@ export function ImportDialog({
   async function selectFile(file: File | undefined) {
     if (!file) return;
 
-    setAddedCount(0);
     const result = parseImport(await file.text(), sections, types);
     setSelection({ name: file.name, result });
   }
 
   const result = selection?.result;
   const ready = result && "questions" in result ? result : null;
+  const errors = result && "errors" in result ? result.errors : [];
   const total = ready?.summary.reduce((sum, { count }) => sum + count, 0) ?? 0;
 
   function confirm() {
     if (!ready) return;
     onImport(ready.questions, mode);
-    // Cleared, so the same file cannot be added twice by a second click.
-    setSelection(null);
-    setAddedCount(total);
+    setToast(
+      `Imported ${countText(total)}. Upload any pictures or maps on their question cards.`,
+    );
+    // Closing also clears the file, so it cannot be added twice.
+    dialogRef.current?.close();
   }
 
   return (
@@ -78,7 +82,10 @@ export function ImportDialog({
       <button
         type="button"
         aria-haspopup="dialog"
-        onClick={() => dialogRef.current?.showModal()}
+        onClick={() => {
+          setToast("");
+          dialogRef.current?.showModal();
+        }}
         className="flex cursor-pointer items-center gap-2 rounded-md border border-foreground/20 px-3 py-2 text-sm font-medium hover:bg-foreground/5"
       >
         <Upload aria-hidden className="size-4" />
@@ -90,7 +97,6 @@ export function ImportDialog({
         aria-labelledby="import-title"
         onClose={() => {
           setSelection(null);
-          setAddedCount(0);
           setMode("add");
         }}
         // Only clicks on the backdrop have the dialog itself as their target.
@@ -102,7 +108,7 @@ export function ImportDialog({
         onDrop={(event) => event.preventDefault()}
         className="m-auto max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-md rounded-xl border border-foreground/10 bg-background text-foreground shadow-xl backdrop:bg-black/50"
       >
-        <div className="space-y-4 p-5 sm:p-6">
+        <div className="space-y-4 px-5 pt-5 sm:px-6 sm:pt-6">
           <div className="flex items-center justify-between">
             <h2 id="import-title" className="text-lg font-semibold">
               Import Questions
@@ -136,55 +142,56 @@ export function ImportDialog({
           <ImportModePicker value={mode} onChange={setMode} />
 
           <div role="status" className="text-sm">
-            {addedCount > 0 && (
-              <p className="font-medium">
-                Imported {countText(addedCount)}. Upload any pictures or maps on their question cards.
-              </p>
-            )}
-            {selection && (
-              <>
-                {"errors" in selection.result ? (
-                  <div className="text-red-600">
-                    <p>Nothing can be imported until this is fixed:</p>
-                    <ul className="list-disc pl-5">
-                      {selection.result.errors
-                        .slice(0, MAX_ERRORS)
-                        .map((error, index) => (
-                          <li key={index}>{error}</li>
-                        ))}
-                    </ul>
-                    {selection.result.errors.length > MAX_ERRORS && (
-                      <p>
-                        …and {selection.result.errors.length - MAX_ERRORS} more.
-                      </p>
-                    )}
-                  </div>
-                ) : (
-                  <ImportSummary summary={selection.result.summary} />
-                )}
-              </>
-            )}
+            {ready && <ImportSummary summary={ready.summary} />}
           </div>
 
-          <div className="flex justify-end gap-2 border-t border-foreground/10 pt-4">
-            <button
-              type="button"
-              onClick={() => dialogRef.current?.close()}
-              className="cursor-pointer rounded-md border border-foreground/20 px-4 py-2 text-sm font-medium hover:bg-foreground/5"
-            >
-              {addedCount > 0 ? "Done" : "Cancel"}
-            </button>
-            <button
-              type="button"
-              disabled={!ready}
-              onClick={confirm}
-              className="cursor-pointer rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background disabled:cursor-not-allowed disabled:opacity-40"
-            >
-              {mode === "replace" ? "Replace" : "Import"}
-            </button>
+          {/* Stays in view, so the reason Import is off is never scrolled away. */}
+          <div className="sticky bottom-0 -mx-1 space-y-3 px-1 border-t border-foreground/10 bg-background py-4">
+            <div role="status" className="text-sm">
+              {errors.length > 0 ? (
+                <div className="max-h-32 overflow-y-auto text-red-600">
+                  <p className="font-medium">
+                    Nothing can be imported until this is fixed:
+                  </p>
+                  <ul className="list-disc pl-5">
+                    {errors.slice(0, MAX_ERRORS).map((error, index) => (
+                      <li key={index}>{error}</li>
+                    ))}
+                  </ul>
+                  {errors.length > MAX_ERRORS && (
+                    <p>…and {errors.length - MAX_ERRORS} more.</p>
+                  )}
+                </div>
+              ) : (
+                !selection && (
+                  <p className="text-foreground/60">
+                    Choose a JSON file to turn on the button.
+                  </p>
+                )
+              )}
+            </div>
+            <div className="flex justify-end gap-2">
+              <button
+                type="button"
+                onClick={() => dialogRef.current?.close()}
+                className="cursor-pointer rounded-md border border-foreground/20 px-4 py-2 text-sm font-medium hover:bg-foreground/5"
+              >
+                Cancel
+              </button>
+              <button
+                type="button"
+                disabled={!ready}
+                onClick={confirm}
+                className="cursor-pointer rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background disabled:cursor-not-allowed disabled:opacity-40"
+              >
+                {mode === "replace" ? "Replace" : "Import"}
+              </button>
+            </div>
           </div>
         </div>
       </dialog>
+
+      <ImportToast message={toast} onClose={closeToast} />
     </>
   );
 }

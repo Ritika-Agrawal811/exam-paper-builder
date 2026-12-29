@@ -5,6 +5,7 @@ import {
   questionGroups,
   type Question,
   type QuestionKind,
+  type QuestionTableRow,
   type QuestionsBySection,
 } from "@/features/paper/model/questions";
 
@@ -17,14 +18,16 @@ export type ImportResult =
 /** The fields each type accepts besides `type`, `question` and `marks`. */
 const extraFields: Record<string, string[]> = {
   "mcq-simple": ["options", "optionsPerRow"],
+  "mcq-sequence": ["tableHeaders", "tableRows", "options", "optionsPerRow"],
   "mcq-statements": ["statements", "options", "optionsPerRow"],
   "mcq-reasoning": ["assertion", "reason", "options", "optionsPerRow"],
   "mcq-match": ["pairs", "options", "optionsPerRow"],
+  "mcq-correct-pair": ["pairs"],
   "mcq-image": ["options", "optionsPerRow"],
   vsa: ["or"],
   sa: ["or"],
   la: ["or"],
-  case: ["passage", "subQuestions"],
+  case: ["passageTitle", "passage", "subQuestions"],
   map: ["places", "subQuestions"],
 };
 
@@ -91,6 +94,14 @@ function readQuestion(
       const part = { text: toText(item.question), marks: toText(item.marks) };
       return part.text && Number(part.marks || NaN) >= 0 ? part : null;
     });
+  const tableRow = (item: unknown): QuestionTableRow | null => {
+    if (
+      !Array.isArray(item) ||
+      item.length !== 3 ||
+      !item.every((cell) => typeof cell === "string")
+    ) return null;
+    return [item[0].trim(), item[1].trim(), item[2].trim()];
+  };
 
   // Some types come with a default question, which the file may override.
   if (entry.question !== undefined || !question.text) {
@@ -105,7 +116,7 @@ function readQuestion(
 
   if (entry.or !== undefined) question.alternative = required(entry.or, "or");
 
-  if (type.startsWith("mcq")) {
+  if (type.startsWith("mcq") && type !== "mcq-correct-pair") {
     // Assertion and reasoning has standard options unless the file gives others.
     if (type !== "mcq-reasoning" || entry.options !== undefined) {
       question.options = textList("options");
@@ -118,11 +129,17 @@ function readQuestion(
     } else question.optionsPerRow = perRow;
   }
   if (type === "mcq-statements") question.statements = textList("statements");
+  if (type === "mcq-sequence") {
+    const headers = tableRow(entry.tableHeaders);
+    if (headers === null) fail(`"tableHeaders" must have three text entries`);
+    else question.tableHeaders = headers;
+    question.tableRows = list("tableRows", tableRow);
+  }
   if (type === "mcq-reasoning") {
     question.assertion = required(entry.assertion, "assertion");
     question.reason = required(entry.reason, "reason");
   }
-  if (type === "mcq-match") {
+  if (type === "mcq-match" || type === "mcq-correct-pair") {
     question.pairs = list("pairs", (item) => {
       if (!isObject(item)) return null;
       const pair = { left: toText(item.a), right: toText(item.b) };
@@ -130,6 +147,9 @@ function readQuestion(
     });
   }
   if (type === "case") {
+    if (entry.passageTitle !== undefined) {
+      question.passageTitle = toText(entry.passageTitle);
+    }
     question.passage = required(entry.passage, "passage");
     question.parts = subQuestions();
   }
@@ -158,10 +178,19 @@ export function parseImport(
   try {
     // Some Windows editors start files with an invisible byte order mark.
     data = JSON.parse(json.replace(/^\uFEFF/, ""));
-  } catch {
-    return { errors: ["This is not a valid JSON file."] };
+  } catch (error) {
+    // The parser's own words say where the file goes wrong.
+    const reason = error instanceof Error ? ` ${error.message}` : "";
+    return { errors: [`This is not a valid JSON file.${reason}`] };
   }
 
+  if (isObject(data) && isObject(data.content) && data.paperId) {
+    return {
+      errors: [
+        "This is a saved paper file, not a question import file. Use Download JSON template for the right format.",
+      ],
+    };
+  }
   if (!isObject(data) || !Array.isArray(data.sections)) {
     return { errors: [`The file needs a "sections" list.`] };
   }

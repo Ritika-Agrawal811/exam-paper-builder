@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* Saved papers are data, not somewhere to look for class names. */
+@source not "../../saved-paper";
 
 :root {
   --background: #ffffff;

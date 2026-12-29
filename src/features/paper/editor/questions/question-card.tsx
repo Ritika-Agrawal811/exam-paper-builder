@@ -1,6 +1,5 @@
-import { Archive, ChevronDown, Pencil, Trash2 } from "lucide-react";
-import { useId, useRef, useState } from "react";
-import { flushSync } from "react-dom";
+import { Archive, ChevronDown, Eye, Trash2 } from "lucide-react";
+import { useId, useState } from "react";
 
 import { QuestionFields } from "@/features/paper/editor/questions/question-fields";
 import { kindName, type Question } from "@/features/paper/model/questions";
@@ -12,6 +11,8 @@ type QuestionCardProps = {
   /** Cards start collapsed unless this is set. */
   defaultOpen: boolean;
   onChange: (changes: Partial<Question>) => void;
+  /** Shows where the question is on the paper. */
+  onPreview: () => void;
   onArchive: () => void;
   onRemove: () => void;
 };
@@ -21,19 +22,12 @@ export function QuestionCard({
   number,
   defaultOpen,
   onChange,
+  onPreview,
   onArchive,
   onRemove,
 }: QuestionCardProps) {
   const [isOpen, setIsOpen] = useState(defaultOpen);
   const bodyId = useId();
-  const formRef = useRef<HTMLFormElement>(null);
-
-  /** Opens the card and puts the cursor in the question. */
-  function handleEdit() {
-    // The form must be visible before anything in it can take focus.
-    flushSync(() => setIsOpen(true));
-    formRef.current?.querySelector("textarea")?.focus();
-  }
 
   return (
     <div
@@ -67,13 +61,12 @@ export function QuestionCard({
             )}
           </span>
         </button>
-        <IconButton icon={Pencil} tooltip="Edit" onClick={handleEdit} />
+        <IconButton icon={Eye} tooltip="Preview" onClick={onPreview} />
         <IconButton icon={Archive} tooltip="Archive" onClick={onArchive} />
         <IconButton icon={Trash2} tooltip="Delete" onClick={onRemove} />
       </div>
 
       <form
-        ref={formRef}
         id={bodyId}
         hidden={!isOpen}
         onSubmit={(event) => event.preventDefault()}

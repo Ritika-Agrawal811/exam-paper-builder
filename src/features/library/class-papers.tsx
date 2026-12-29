@@ -13,10 +13,13 @@ import { PaperRow } from "@/features/library/paper-row";
 import {
   defaultFileName,
   paperListKey,
-  paperSavedKeys,
   paperStorageKey,
   startingPapers,
+  toEntry,
 } from "@/features/library/papers";
+import { deletePaperFiles } from "@/features/paper/files/actions";
+import { paperSavedKeys } from "@/features/paper/files/draft";
+import { usePaperFiles } from "@/features/paper/files/use-paper-files";
 import { paperFormats } from "@/features/paper/model/formats";
 import { removeSaved, useSavedState, useSaveFailed } from "@/lib/saved-state";
 
@@ -38,14 +41,34 @@ export function ClassPapers({ examClass, category }: ClassPapersProps) {
     null,
   );
 
-  const shown = papers.filter(
+  const { files, failed, reload } = usePaperFiles(examClass.id);
+  const [deleteFailed, setDeleteFailed] = useState(false);
+
+  // Papers saved from another browser are listed too.
+  const listed = [
+    ...papers,
+    ...(files ?? [])
+      .filter((file) => !papers.some(({ id }) => id === file.paperId))
+      .map(toEntry),
+  ];
+  const shown = listed.filter(
     (paper) => exams[paper.examId].category === category,
   );
 
-  function deletePaper(id: string) {
+  async function deletePaper(id: string) {
+    setDeleting(null);
+    setDeleteFailed(false);
+    try {
+      // The file first: if it stays, the paper must stay too.
+      await deletePaperFiles(examClass.id, id);
+    } catch (error) {
+      console.error(error);
+      setDeleteFailed(true);
+      return;
+    }
     removeSaved(paperSavedKeys(paperStorageKey(examClass.id, id)));
     setPapers((all) => all.filter((paper) => paper.id !== id));
-    setDeleting(null);
+    await reload();
   }
 
   return (
@@ -65,6 +88,17 @@ export function ClassPapers({ examClass, category }: ClassPapersProps) {
       {saveFailed && (
         <p role="alert" className="mt-2 text-sm text-red-600">
           The list could not be saved, so a refresh will lose this change.
+        </p>
+      )}
+
+      {failed && (
+        <p role="alert" className="mt-2 text-sm text-red-600">
+          The saved files could not be read.
+        </p>
+      )}
+      {deleteFailed && (
+        <p role="alert" className="mt-2 text-sm text-red-600">
+          The paper could not be deleted.
         </p>
       )}
 
@@ -91,6 +125,7 @@ export function ClassPapers({ examClass, category }: ClassPapersProps) {
                 format={paperFormats[formatFor(examClass, paper.examId)]}
                 href={`/class/${examClass.id}/${paper.id}`}
                 storageKey={paperStorageKey(examClass.id, paper.id)}
+                file={files?.find((file) => file.paperId === paper.id) ?? null}
                 onDelete={(name) => setDeleting({ id: paper.id, name })}
               />
             ))}
@@ -112,7 +147,7 @@ export function ClassPapers({ examClass, category }: ClassPapersProps) {
         <DeletePaperDialog
           name={deleting.name}
           onCancel={() => setDeleting(null)}
-          onConfirm={() => deletePaper(deleting.id)}
+          onConfirm={() => void deletePaper(deleting.id)}
         />
       )}
 
@@ -120,7 +155,7 @@ export function ClassPapers({ examClass, category }: ClassPapersProps) {
         ref={dialogRef}
         examClass={examClass}
         category={category}
-        papers={papers}
+        papers={listed}
         onAdd={(paper) => setPapers((all) => [...all, paper])}
       />
     </div>

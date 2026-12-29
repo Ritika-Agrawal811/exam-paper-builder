@@ -7,20 +7,24 @@ export const categories = [
 
 export type CategoryId = (typeof categories)[number]["id"];
 
+/** `folder` is where papers are saved under saved-paper/class-<id>/. */
 export const exams = {
   "unit-test": {
     category: "unit",
     title: "Unit Test",
+    folder: "unit",
     examName: "Unit Test (2026-27)",
   },
   "half-yearly": {
     category: "main",
     title: "Half Yearly",
+    folder: "half-yearly",
     examName: "Half-Yearly Examination (2026-27)",
   },
   annual: {
     category: "main",
     title: "Annual Exam",
+    folder: "annual",
     examName: "Annual Examination (2026-27)",
   },
 } as const;

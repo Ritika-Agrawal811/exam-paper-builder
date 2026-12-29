@@ -19,29 +19,70 @@ import {
 } from "@/features/paper/export/word/blocks";
 import type { TextPart } from "@/features/paper/model/paper-style";
 import {
+  blankQuestionTableRow,
   isWritten,
   optionLabel,
   optionRows,
+  pairLabel,
   printable,
   romanLabel,
   statementLabel,
   type Question,
 } from "@/features/paper/model/questions";
 
+function sequenceTable(
+  question: Question,
+  inner: number,
+  para: TextBuilders["para"],
+) {
+  const width = Math.floor(inner / 3);
+  const widths = [width, width, inner - width * 2];
+  const row = (cells: string[], heading = false) =>
+    new TableRow({
+      children: cells.map((text, index) =>
+        new TableCell({
+          width: { size: widths[index], type: WidthType.DXA },
+          margins: {
+            top: twips(3),
+            bottom: twips(3),
+            left: twips(6),
+            right: twips(6),
+          },
+          children: [
+            para("answers", text, heading ? centred : {}, heading ? { bold: true } : {}),
+          ],
+        }),
+      ),
+    });
+
+  return new Table({
+    width: { size: inner, type: WidthType.DXA },
+    columnWidths: widths,
+    layout: TableLayoutType.FIXED,
+    rows: [
+      row(question.tableHeaders ?? blankQuestionTableRow(), true),
+      ...(question.tableRows ?? []).map((cells) => row(cells)),
+    ],
+  });
+}
+
 /** The two ruled columns of a "match the following" question. */
 function matchTable(
   pairs: Question["pairs"],
   inner: number,
   para: TextBuilders["para"],
+  correctPair: boolean,
 ) {
-  const half = Math.floor(inner / 2);
-  const cell = (child: Paragraph) =>
+  const numberWidth = correctPair ? Math.floor(inner / 10) : 0;
+  const half = Math.floor((inner - numberWidth) / 2);
+  const widths = correctPair ? [numberWidth, half, half] : [half, half];
+  const cell = (child: Paragraph, width: number) =>
     new TableCell({
-      width: { size: half, type: WidthType.DXA },
+      width: { size: width, type: WidthType.DXA },
       margins: {
         top: twips(3),
         bottom: twips(3),
-        left: twips(24),
+        left: twips(8),
         right: twips(6),
       },
       children: [child],
@@ -50,23 +91,29 @@ function matchTable(
     para("answers", `${label}  ${value}`);
 
   return new Table({
-    width: { size: half * 2, type: WidthType.DXA },
-    columnWidths: [half, half],
+    width: { size: widths.reduce((sum, width) => sum + width, 0), type: WidthType.DXA },
+    columnWidths: widths,
     layout: TableLayoutType.FIXED,
     rows: [
       new TableRow({
-        children: ["Column A", "Column B"].map((title) =>
-          cell(para("answers", title, centred, { bold: true })),
+        children: (correctPair ? ["", "Column A", "Column B"] : ["Column A", "Column B"]).map((title, index) =>
+          cell(para("answers", title, centred, { bold: true }), widths[index]),
         ),
       }),
       ...pairs.map(
         (pair, i) =>
           new TableRow({
             cantSplit: true,
-            children: [
-              cell(item(romanLabel(i), pair.left)),
-              cell(item(optionLabel(i), pair.right)),
-            ],
+            children: correctPair
+              ? [
+                  cell(para("answers", pairLabel(i)), numberWidth),
+                  cell(para("answers", pair.left), half),
+                  cell(para("answers", pair.right), half),
+                ]
+              : [
+                  cell(item(romanLabel(i), pair.left), half),
+                  cell(item(optionLabel(i), pair.right), half),
+                ],
           }),
       ),
     ],
@@ -140,11 +187,20 @@ export async function questionContent(
       );
     }
   }
+  if (question.passageTitle?.trim()) {
+    content.push(
+      para("answers", question.passageTitle.trim(), centred, { bold: true }),
+    );
+  }
   if (question.passage) body(question.passage);
   statements.forEach((text, i) => body(`${statementLabel(i)} : ${text}`));
 
+  if (question.kind === "mcq-sequence") {
+    content.push(sequenceTable(question, inner, para));
+  }
+
   if (pairs.length > 0) {
-    content.push(matchTable(pairs, inner, para));
+    content.push(matchTable(pairs, inner, para, question.kind === "mcq-correct-pair"));
   }
 
   if (question.image) {
@@ -161,7 +217,7 @@ export async function questionContent(
     );
   }
 
-  if (options.length > 0) {
+  if (question.kind !== "mcq-correct-pair" && options.length > 0) {
     const above = tight ? {} : gap;
     const title = question.kind === "mcq-match";
     if (title) content.push(para("question", "Options", gap));

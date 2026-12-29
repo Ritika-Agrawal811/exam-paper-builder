@@ -1,8 +1,11 @@
 import { Trash2 } from "lucide-react";
 import Link from "next/link";
 
+import { openDraft, paperSavedKeys } from "@/features/paper/files/draft";
+import type { PaperFile } from "@/features/paper/files/paper-file";
 import type { PaperFormat } from "@/features/paper/model/formats";
-import { useStoredText } from "@/lib/saved-state";
+import { defaultPaperStyle } from "@/features/paper/model/paper-style";
+import { useStoredTexts } from "@/lib/saved-state";
 
 type PaperRowProps = {
   /** Shown until the paper's file is renamed. */
@@ -12,38 +15,38 @@ type PaperRowProps = {
   storageKey: string;
   /** Says what an untouched paper holds. */
   format: PaperFormat;
+  /** The paper's saved file, if it has one. */
+  file: PaperFile | null;
   /** Given the name the row shows. */
   onDelete: (name: string) => void;
 };
 
-function parse<T>(text: string | null, fallback: T): T {
-  try {
-    return text === null ? fallback : (JSON.parse(text) as T);
-  } catch {
-    return fallback;
-  }
-}
-
-/** A paper's row, showing what is saved in it so far. */
+/** A paper's row, showing what is in it so far. */
 export function PaperRow({
   defaultName,
   examName,
   href,
   storageKey,
   format,
+  file,
   onDelete,
 }: PaperRowProps) {
-  const name =
-    parse(useStoredText(`${storageKey}:file-name`), "") || defaultName;
-  const letterhead = parse(useStoredText(`${storageKey}:letterhead`), {
-    ...format.letterhead,
-    examName,
-  });
-  const questions = parse(
-    useStoredText(`${storageKey}:questions`),
-    format.questions,
+  const texts = useStoredTexts(paperSavedKeys(storageKey));
+  const { content } = openDraft(
+    storageKey,
+    (key) => texts.get(key) ?? null,
+    {
+      letterhead: { ...format.letterhead, examName },
+      instructions: format.instructions,
+      questions: format.questions,
+      style: defaultPaperStyle,
+      fileName: "",
+    },
+    file,
   );
-  const count = Object.values(questions)
+  const { letterhead } = content;
+  const name = content.fileName || defaultName;
+  const count = Object.values(content.questions)
     .flat()
     .filter((question) => !question.archived).length;
 

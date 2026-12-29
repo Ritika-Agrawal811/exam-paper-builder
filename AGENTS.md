@@ -18,15 +18,18 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 # Exam Paper Generator
 
-A front-end only Next.js app for building school exam papers. Read
+A Next.js app for building school exam papers, run on the user's own computer. Read
 [docs/PROJECT.md](docs/PROJECT.md) before changing anything: it covers the
 features, paper formats, architecture and saved data.
 
 ## Hard rules
 
-- **No database, backend APIs, authentication or AI integrations.** Ask before
-  adding a dependency.
-- **Never lose saved work.** Teachers' papers exist only in their browser.
+- **No database, backend APIs, authentication or AI integrations.** The only
+  server code is `features/paper/files/actions.ts`, which reads and writes
+  `saved-paper/`. Ask before adding a dependency.
+- **Never lose saved work.** Teachers' papers are files in `saved-paper/`, and
+  unsaved edits exist only in their browser.
+  - Read old paper files too: new fields in them must be optional.
   - Do not rename or reshape a `localStorage` key or value without reading the old
     form too. New fields must be optional.
   - Changing a section id in a format hides the questions saved under it.
@@ -42,6 +45,7 @@ features, paper formats, architecture and saved data.
 | ------ | ----- |
 | Data types, defaults, rules (no UI) | `features/paper/model/` |
 | Forms | `features/paper/editor/` |
+| Paper files on disk | `features/paper/files/` |
 | How the paper looks | `features/paper/preview/` and `export/word/` |
 | Landing page list of papers | `features/library/` |
 | Control used by more than one feature | `components/ui/` |
@@ -97,7 +101,8 @@ npm run build
 
 There are no automated tests, so also try the change in a browser.
 
-- Use a separate browser profile, so the user's saved papers are not touched.
+- Use a separate browser profile and a copy of the project, so the user's saved
+  papers are not touched.
 - If the user's dev server is already running, use it or another port; do not stop it.
 - For layout changes, check the preview, the PDF and the Word file. macOS Quick
   Look does not render Word tables faithfully, so say if you could not open the

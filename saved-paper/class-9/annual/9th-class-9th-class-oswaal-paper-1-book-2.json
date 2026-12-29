@@ -1,0 +1,3543 @@
+{
+  "classId": "9",
+  "paperId": "my5tw28d-lxm1jv",
+  "examId": "annual",
+  "name": "9th-class-oswaal-paper-1-book-2",
+  "examName": "Annual Examination (2026-27)",
+  "version": 1,
+  "savedAt": "2026-12-27T15:22:16.925Z",
+  "content": {
+    "letterhead": {
+      "logo": "",
+      "schoolName": "Sanskar Public School, Gr. Noida West",
+      "examName": "Annual Examination (2026-27)",
+      "subject": "Social Science",
+      "subjectCode": "087",
+      "set": "A",
+      "timeAllowed": "3 hours",
+      "maximumMarks": "80"
+    },
+    "instructions": {
+      "totalQuestions": "36",
+      "sections": [
+        {
+          "id": "history",
+          "name": "History"
+        },
+        {
+          "id": "geography",
+          "name": "Geography"
+        },
+        {
+          "id": "political-science",
+          "name": "Political Science"
+        },
+        {
+          "id": "economics",
+          "name": "Economics"
+        }
+      ],
+      "marksPerSection": "20",
+      "types": {
+        "mcq": {
+          "enabled": true,
+          "marks": "",
+          "wordLimit": ""
+        },
+        "vsa": {
+          "enabled": true,
+          "marks": "2",
+          "wordLimit": "40"
+        },
+        "sa": {
+          "enabled": true,
+          "marks": "3",
+          "wordLimit": "60"
+        },
+        "la": {
+          "enabled": true,
+          "marks": "5",
+          "wordLimit": "120"
+        },
+        "cbq": {
+          "enabled": true,
+          "marks": "4",
+          "wordLimit": "100"
+        },
+        "map": {
+          "enabled": true,
+          "marks": "5",
+          "wordLimit": ""
+        }
+      },
+      "mapDetails": "2 marks (Section A) and 3 marks (Section B)",
+      "internalChoice": true,
+      "extraPoints": []
+    },
+    "questions": {
+      "history": [
+        {
+          "id": "sample",
+          "kind": "mcq-statements",
+          "text": "Identify the facts about the town planning of harappan civilization",
+          "marks": "1",
+          "archived": true,
+          "statements": [
+            "The upper town was built on a raised ground.",
+            "Most of the buildings were five or six storeyed.",
+            "All the buildings were built of burnt bricks.",
+            "The ruling class lived at lower town"
+          ],
+          "options": [
+            "P and Q",
+            "R and S",
+            "P and R",
+            "Q and S"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxs-b99hja",
+          "kind": "mcq-simple",
+          "text": "Which of the following CORRECTLY matches a Bhakti saint with their philosophical tradition and key contribution?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Kabir - Saguna Bhakti; devoted to Lord Rama through idol worship",
+            "(B) Mirabai - Nirguna Bhakti; rejected all forms of devotion",
+            "(C) Tulsidas - Saguna Bhakti; authored Ramcharitmanas in Awadhi, making the Ramayana accessible to common people",
+            "(D) Guru Nanak - Saguna Bhakti; founder of the Chola dynasty"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxs-xow5g9",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "assertion": "The Vijayanagara Empire resisted invasions from the Bahmani Sultanate for over a century and built grand fortifications and temples at Hampi.",
+          "reason": "Regional kingdoms in medieval India combined military readiness with cultural patronage to sustain their sovereignty over long periods.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-va95wd",
+          "kind": "mcq-match",
+          "text": "Match Column - I with Column - II and choose the correct option:",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) I-(b), II-(a), III-(d), IV-(c)",
+            "(B) I-(a), II-(b), III-(c), IV-(d)",
+            "(C) I-(d), II-(c), III-(a), IV-(b)",
+            "(D) I-(b), II-(d), III-(c), IV-(a)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "(I) Aryabhata - Aryabhatiya",
+              "right": "(a) First formal definition of zero as a number with arithmetic properties"
+            },
+            {
+              "left": "(II) Brahmagupta - Brahmasphutasiddhanta",
+              "right": "(b) Mathematics and Astronomy; calculated pi ≈ 3.1416; Earth rotates on its axis"
+            },
+            {
+              "left": "(III) Sushruta - Sushruta Samhita",
+              "right": "(c) Internal medicine (Ayurveda); diagnosis and herbal pharmacology"
+            },
+            {
+              "left": "(IV) Charaka - Charaka Samhita",
+              "right": "(d) Surgery; described 300+ procedures including rhinoplasty and cataract surgery"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5twsxt-l72i02",
+          "kind": "mcq-simple",
+          "text": "Which of the following statements about India's ancient trade with the Roman Empire is CORRECT?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) India had a trade deficit with Rome because it imported more than it exported",
+            "(B) The Roman historian Pliny praised India's trade surplus as beneficial to Rome",
+            "(C) Thousands of Roman gold and silver coins found in South India provide archaeological evidence of extensive trade between India and Rome",
+            "(D) India imported silk and spices from Rome in exchange for wine and glassware"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-ie4xmf",
+          "kind": "vsa-choice",
+          "text": "How did Chhatrapati Shivaji Maharaj use guerrilla warfare and the terrain of the Western Ghats to challenge Mughal authority? Explain.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "How did India's trade with Southeast Asia go beyond economic exchange to create lasting cultural connections? Explain with one example.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-xh0rma",
+          "kind": "sa",
+          "text": "\"The Bhakti movement was a social reform movement as much as a religious one.\" Examine this statement with reference to the teachings of any two Bhakti saints and their impact on society.",
+          "marks": "3",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-s7513z",
+          "kind": "la-choice",
+          "text": "\"India's ancient knowledge systems in mathematics, astronomy and medicine made lasting contributions to world civilisation.\" Justify with specific examples of scholars, their key works and the path by which this knowledge reached Europe.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"The period 1000-1700 CE in India witnessed remarkable political, cultural and economic resilience despite repeated foreign invasions.\" Justify the statement with specific examples from military strategies, cultural contributions and economic activity.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-rfh64i",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "INDIA AND THE WORLD TRADE, CULTURE AND KNOWLEDGE (1900 BCE-1200 CE): India was one of the most important participants in ancient global trade and cultural exchange. From the Harappan civilisation onwards, Indian merchants maintained commercial links with Mesopotamia, exchanging cotton textiles, ivory and carnelian beads for wool, silver and tin. By the first century CE, India's trade with the Roman Empire had grown enormously. Roman historian Pliny complained that Rome was losing enormous amounts of gold to India in exchange for spices, textiles and gems. Thousands of Roman coins excavated across South India confirm India's trade surplus with Rome. India also maintained vibrant trade with Southeast Asia through the Bay of Bengal. Indian traders, Brahmins and Buddhist monks introduced Sanskrit, Hindu and Buddhist religious practices, and Indian styles of governance to kingdoms in Cambodia, Indonesia and Thailand. Temples like Angkor Wat (originally a Hindu temple dedicated to Lord Vishnu) in Cambodia and Borobudur (a Buddhist monument) in Java stand as enduring evidence of India's cultural influence. This influence was voluntary and peaceful - local rulers adopted Indian culture for its prestige and usefulness in governance.",
+          "parts": [
+            {
+              "text": "What does the archaeological evidence of thousands of Roman coins in South India confirm about India's trade with Rome?",
+              "marks": "1"
+            },
+            {
+              "text": "Name one monument in Southeast Asia that demonstrates India's cultural influence, and state which religion it was originally dedicated to.",
+              "marks": "1"
+            },
+            {
+              "text": "How did India's trade with Southeast Asia create lasting cultural connections beyond economic exchange? Explain with evidence from the passage.",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-6hrcie",
+          "kind": "map",
+          "text": "On the given outline map, locate and label the following:",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [
+            {
+              "text": "Identify (A): The South Indian port city on the eastern coast (near modern Puducherry) confirmed as a major Indo-Roman trading centre through excavations of Roman pottery, amphorae and coins.",
+              "marks": "1"
+            },
+            {
+              "text": "Identify (B): The site in Rajasthan of one of India's largest hill forts, spread over 700 acres, associated with Rajput valour and used as a seat of defence and administration in medieval India.",
+              "marks": "1"
+            }
+          ],
+          "places": [
+            "A (South Indian port city near Puducherry - Arikamedu)",
+            "B (Rajasthan hill fort - Chittorgarh Fort)"
+          ]
+        },
+        {
+          "id": "my5u0zex-aaghd3",
+          "kind": "mcq-simple",
+          "text": "Which of the following CORRECTLY matches a Bhakti saint with their philosophical tradition and key contribution?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Kabir - Saguna Bhakti; devoted to Lord Rama through idol worship",
+            "(B) Mirabai - Nirguna Bhakti; rejected all forms of devotion",
+            "(C) Tulsidas - Saguna Bhakti; authored Ramcharitmanas in Awadhi, making the Ramayana accessible to common people",
+            "(D) Guru Nanak - Saguna Bhakti; founder of the Chola dynasty"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-rm52nr",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "assertion": "The Vijayanagara Empire resisted invasions from the Bahmani Sultanate for over a century and built grand fortifications and temples at Hampi.",
+          "reason": "Regional kingdoms in medieval India combined military readiness with cultural patronage to sustain their sovereignty over long periods.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-pct0b6",
+          "kind": "mcq-match",
+          "text": "Match Column - I with Column - II and choose the correct option:",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) I-(b), II-(a), III-(d), IV-(c)",
+            "(B) I-(a), II-(b), III-(c), IV-(d)",
+            "(C) I-(d), II-(c), III-(a), IV-(b)",
+            "(D) I-(b), II-(d), III-(c), IV-(a)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "(I) Aryabhata - Aryabhatiya",
+              "right": "(a) First formal definition of zero as a number with arithmetic properties"
+            },
+            {
+              "left": "(II) Brahmagupta - Brahmasphutasiddhanta",
+              "right": "(b) Mathematics and Astronomy; calculated pi ≈ 3.1416; Earth rotates on its axis"
+            },
+            {
+              "left": "(III) Sushruta - Sushruta Samhita",
+              "right": "(c) Internal medicine (Ayurveda); diagnosis and herbal pharmacology"
+            },
+            {
+              "left": "(IV) Charaka - Charaka Samhita",
+              "right": "(d) Surgery; described 300+ procedures including rhinoplasty and cataract surgery"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u0zex-46i21w",
+          "kind": "mcq-simple",
+          "text": "Which of the following statements about India's ancient trade with the Roman Empire is CORRECT?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) India had a trade deficit with Rome because it imported more than it exported",
+            "(B) The Roman historian Pliny praised India's trade surplus as beneficial to Rome",
+            "(C) Thousands of Roman gold and silver coins found in South India provide archaeological evidence of extensive trade between India and Rome",
+            "(D) India imported silk and spices from Rome in exchange for wine and glassware"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-guyjm7",
+          "kind": "vsa-choice",
+          "text": "How did Chhatrapati Shivaji Maharaj use guerrilla warfare and the terrain of the Western Ghats to challenge Mughal authority? Explain.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "How did India's trade with Southeast Asia go beyond economic exchange to create lasting cultural connections? Explain with one example.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-1t0m49",
+          "kind": "sa",
+          "text": "\"The Bhakti movement was a social reform movement as much as a religious one.\" Examine this statement with reference to the teachings of any two Bhakti saints and their impact on society.",
+          "marks": "3",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-jsfufy",
+          "kind": "la-choice",
+          "text": "\"India's ancient knowledge systems in mathematics, astronomy and medicine made lasting contributions to world civilisation.\" Justify with specific examples of scholars, their key works and the path by which this knowledge reached Europe.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"The period 1000-1700 CE in India witnessed remarkable political, cultural and economic resilience despite repeated foreign invasions.\" Justify the statement with specific examples from military strategies, cultural contributions and economic activity.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-cb0h5m",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "INDIA AND THE WORLD TRADE, CULTURE AND KNOWLEDGE (1900 BCE-1200 CE): India was one of the most important participants in ancient global trade and cultural exchange. From the Harappan civilisation onwards, Indian merchants maintained commercial links with Mesopotamia, exchanging cotton textiles, ivory and carnelian beads for wool, silver and tin. By the first century CE, India's trade with the Roman Empire had grown enormously. Roman historian Pliny complained that Rome was losing enormous amounts of gold to India in exchange for spices, textiles and gems. Thousands of Roman coins excavated across South India confirm India's trade surplus with Rome. India also maintained vibrant trade with Southeast Asia through the Bay of Bengal. Indian traders, Brahmins and Buddhist monks introduced Sanskrit, Hindu and Buddhist religious practices, and Indian styles of governance to kingdoms in Cambodia, Indonesia and Thailand. Temples like Angkor Wat (originally a Hindu temple dedicated to Lord Vishnu) in Cambodia and Borobudur (a Buddhist monument) in Java stand as enduring evidence of India's cultural influence. This influence was voluntary and peaceful - local rulers adopted Indian culture for its prestige and usefulness in governance.",
+          "parts": [
+            {
+              "text": "What does the archaeological evidence of thousands of Roman coins in South India confirm about India's trade with Rome?",
+              "marks": "1"
+            },
+            {
+              "text": "Name one monument in Southeast Asia that demonstrates India's cultural influence, and state which religion it was originally dedicated to.",
+              "marks": "1"
+            },
+            {
+              "text": "How did India's trade with Southeast Asia create lasting cultural connections beyond economic exchange? Explain with evidence from the passage.",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-1fshj9",
+          "kind": "map",
+          "text": "On the given outline map, locate and label the following:",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [
+            {
+              "text": "Identify (A): The South Indian port city on the eastern coast (near modern Puducherry) confirmed as a major Indo-Roman trading centre through excavations of Roman pottery, amphorae and coins.",
+              "marks": "1"
+            },
+            {
+              "text": "Identify (B): The site in Rajasthan of one of India's largest hill forts, spread over 700 acres, associated with Rajput valour and used as a seat of defence and administration in medieval India.",
+              "marks": "1"
+            }
+          ],
+          "places": [
+            "A (South Indian port city near Puducherry - Arikamedu)",
+            "B (Rajasthan hill fort - Chittorgarh Fort)"
+          ]
+        },
+        {
+          "id": "my5u7zdj-eg32ds",
+          "kind": "mcq-simple",
+          "text": "Which of the following CORRECTLY matches a Bhakti saint with their philosophical tradition and key contribution?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Kabir - Saguna Bhakti; devoted to Lord Rama through idol worship",
+            "Mirabai - Nirguna Bhakti; rejected all forms of devotion",
+            "Tulsidas - Saguna Bhakti; authored Ramcharitmanas in Awadhi, making the Ramayana accessible to common people",
+            "Guru Nanak - Saguna Bhakti; founder of the Chola dynasty"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-qv35ia",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(A) is true, but (R) is false.",
+            "(A) is false, but (R) is true."
+          ],
+          "assertion": "The Vijayanagara Empire resisted invasions from the Bahmani Sultanate for over a century and built grand fortifications and temples at Hampi.",
+          "reason": "Regional kingdoms in medieval India combined military readiness with cultural patronage to sustain their sovereignty over long periods.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-ir92t7",
+          "kind": "mcq-match",
+          "text": "Match Column - I with Column - II and choose the correct option:",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "I-(b), II-(a), III-(d), IV-(c)",
+            "I-(a), II-(b), III-(c), IV-(d)",
+            "I-(d), II-(c), III-(a), IV-(b)",
+            "I-(b), II-(d), III-(c), IV-(a)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "(I) Aryabhata - Aryabhatiya",
+              "right": "(a) First formal definition of zero as a number with arithmetic properties"
+            },
+            {
+              "left": "(II) Brahmagupta - Brahmasphutasiddhanta",
+              "right": "(b) Mathematics and Astronomy; calculated pi ≈ 3.1416; Earth rotates on its axis"
+            },
+            {
+              "left": "(III) Sushruta - Sushruta Samhita",
+              "right": "(c) Internal medicine (Ayurveda); diagnosis and herbal pharmacology"
+            },
+            {
+              "left": "(IV) Charaka - Charaka Samhita",
+              "right": "(d) Surgery; described 300+ procedures including rhinoplasty and cataract surgery"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u7zdj-93kccy",
+          "kind": "mcq-simple",
+          "text": "Which of the following statements about India's ancient trade with the Roman Empire is CORRECT?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "India had a trade deficit with Rome because it imported more than it exported",
+            "The Roman historian Pliny praised India's trade surplus as beneficial to Rome",
+            "Thousands of Roman gold and silver coins found in South India provide archaeological evidence of extensive trade between India and Rome",
+            "India imported silk and spices from Rome in exchange for wine and glassware"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-arzdby",
+          "kind": "vsa-choice",
+          "text": "How did Chhatrapati Shivaji Maharaj use guerrilla warfare and the terrain of the Western Ghats to challenge Mughal authority? Explain.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "How did India's trade with Southeast Asia go beyond economic exchange to create lasting cultural connections? Explain with one example.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-akfxpr",
+          "kind": "sa",
+          "text": "\"The Bhakti movement was a social reform movement as much as a religious one.\" Examine this statement with reference to the teachings of any two Bhakti saints and their impact on society.",
+          "marks": "3",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-krjnr5",
+          "kind": "la-choice",
+          "text": "\"India's ancient knowledge systems in mathematics, astronomy and medicine made lasting contributions to world civilisation.\" Justify with specific examples of scholars, their key works and the path by which this knowledge reached Europe.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"The period 1000-1700 CE in India witnessed remarkable political, cultural and economic resilience despite repeated foreign invasions.\" Justify the statement with specific examples from military strategies, cultural contributions and economic activity.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-c8xpoj",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "INDIA AND THE WORLD TRADE, CULTURE AND KNOWLEDGE (1900 BCE-1200 CE): India was one of the most important participants in ancient global trade and cultural exchange. From the Harappan civilisation onwards, Indian merchants maintained commercial links with Mesopotamia, exchanging cotton textiles, ivory and carnelian beads for wool, silver and tin. By the first century CE, India's trade with the Roman Empire had grown enormously. Roman historian Pliny complained that Rome was losing enormous amounts of gold to India in exchange for spices, textiles and gems. Thousands of Roman coins excavated across South India confirm India's trade surplus with Rome. India also maintained vibrant trade with Southeast Asia through the Bay of Bengal. Indian traders, Brahmins and Buddhist monks introduced Sanskrit, Hindu and Buddhist religious practices, and Indian styles of governance to kingdoms in Cambodia, Indonesia and Thailand. Temples like Angkor Wat (originally a Hindu temple dedicated to Lord Vishnu) in Cambodia and Borobudur (a Buddhist monument) in Java stand as enduring evidence of India's cultural influence. This influence was voluntary and peaceful - local rulers adopted Indian culture for its prestige and usefulness in governance.",
+          "parts": [
+            {
+              "text": "What does the archaeological evidence of thousands of Roman coins in South India confirm about India's trade with Rome?",
+              "marks": "1"
+            },
+            {
+              "text": "Name one monument in Southeast Asia that demonstrates India's cultural influence, and state which religion it was originally dedicated to.",
+              "marks": "1"
+            },
+            {
+              "text": "How did India's trade with Southeast Asia create lasting cultural connections beyond economic exchange? Explain with evidence from the passage.",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-gxilim",
+          "kind": "map",
+          "text": "On the given outline map, locate and label the following:",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [
+            {
+              "text": "Identify (A): The South Indian port city on the eastern coast (near modern Puducherry) confirmed as a major Indo-Roman trading centre through excavations of Roman pottery, amphorae and coins.",
+              "marks": "1"
+            },
+            {
+              "text": "Identify (B): The site in Rajasthan of one of India's largest hill forts, spread over 700 acres, associated with Rajput valour and used as a seat of defence and administration in medieval India.",
+              "marks": "1"
+            }
+          ],
+          "places": [
+            "A (South Indian port city near Puducherry - Arikamedu)",
+            "B (Rajasthan hill fort - Chittorgarh Fort)"
+          ]
+        },
+        {
+          "id": "my5u8v4n-87ccbp",
+          "kind": "mcq-simple",
+          "text": "Which of the following CORRECTLY matches a Bhakti saint with their philosophical tradition and key contribution?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Kabir - Saguna Bhakti; devoted to Lord Rama through idol worship",
+            "Mirabai - Nirguna Bhakti; rejected all forms of devotion",
+            "Tulsidas - Saguna Bhakti; authored Ramcharitmanas in Awadhi, making the Ramayana accessible to common people",
+            "Guru Nanak - Saguna Bhakti; founder of the Chola dynasty"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-qfq0fo",
+          "kind": "mcq-reasoning",
+          "text": "Two statements are given below - Assertion (A) and Reason (R). Read both and choose the correct option: ",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "Both (A) and (R) are true, but (R) is not correct explanation of (A).",
+            "(A) is true, but (R) is false.",
+            "(A) is false, but (R) is true."
+          ],
+          "assertion": "The Vijayanagara Empire resisted invasions from the Bahmani Sultanate for over a century and built grand fortifications and temples at Hampi.",
+          "reason": "Regional kingdoms in medieval India combined military readiness with cultural patronage to sustain their sovereignty over long periods.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-gukbww",
+          "kind": "mcq-match",
+          "text": "Match Column - I with Column - II and choose the correct option:",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "I-(b), II-(a), III-(d), IV-(c)",
+            "I-(a), II-(b), III-(c), IV-(d)",
+            "I-(d), II-(c), III-(a), IV-(b)",
+            "I-(b), II-(d), III-(c), IV-(a)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "Aryabhata - Aryabhatiya",
+              "right": "First formal definition of zero as a number with arithmetic properties"
+            },
+            {
+              "left": "Brahmagupta - Brahmasphutasiddhanta",
+              "right": "Mathematics and Astronomy; calculated pi ≈ 3.1416; Earth rotates on its axis"
+            },
+            {
+              "left": "Sushruta - Sushruta Samhita",
+              "right": "Internal medicine (Ayurveda); diagnosis and herbal pharmacology"
+            },
+            {
+              "left": "Charaka - Charaka Samhita",
+              "right": "Surgery; described 300+ procedures including rhinoplasty and cataract surgery"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u8v4n-cqtssp",
+          "kind": "mcq-simple",
+          "text": "Which of the following statements about India's ancient trade with the Roman Empire is CORRECT?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "India had a trade deficit with Rome because it imported more than it exported",
+            "The Roman historian Pliny praised India's trade surplus as beneficial to Rome",
+            "Thousands of Roman gold and silver coins found in South India provide archaeological evidence of extensive trade between India and Rome",
+            "India imported silk and spices from Rome in exchange for wine and glassware"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-ed72hh",
+          "kind": "vsa-choice",
+          "text": "(a) How did Chhatrapati Shivaji Maharaj use guerrilla warfare and the terrain of the Western Ghats to challenge Mughal authority? Explain.",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "(b) How did India's trade with Southeast Asia go beyond economic exchange to create lasting cultural connections? Explain with one example.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-3yocbu",
+          "kind": "sa",
+          "text": "\"The Bhakti movement was a social reform movement as much as a religious one.\" Examine this statement with reference to the teachings of any two Bhakti saints and their impact on society.",
+          "marks": "3",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-2dpis3",
+          "kind": "la-choice",
+          "text": "(a) \"India's ancient knowledge systems in mathematics, astronomy and medicine made lasting contributions to world civilisation.\" Justify with specific examples of scholars, their key works and the path by which this knowledge reached Europe.",
+          "marks": "5",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "(b) \"The period 1000-1700 CE in India witnessed remarkable political, cultural and economic resilience despite repeated foreign invasions.\" Justify the statement with specific examples from military strategies, cultural contributions and economic activity.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-u40usx",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "India was one of the most important participants in ancient global trade and cultural exchange. From the Harappan civilisation onwards, Indian merchants maintained commercial links with Mesopotamia, exchanging cotton textiles, ivory and carnelian beads for wool, silver and tin. By the first century CE, India's trade with the Roman Empire had grown enormously. Roman historian Pliny complained that Rome was losing enormous amounts of gold to India in exchange for spices, textiles and gems. Thousands of Roman coins excavated across South India confirm India's trade surplus with Rome. India also maintained vibrant trade with Southeast Asia through the Bay of Bengal. Indian traders, Brahmins and Buddhist monks introduced Sanskrit, Hindu and Buddhist religious practices, and Indian styles of governance to kingdoms in Cambodia, Indonesia and Thailand. Temples like Angkor Wat (originally a Hindu temple dedicated to Lord Vishnu) in Cambodia and Borobudur (a Buddhist monument) in Java stand as enduring evidence of India's cultural influence. This influence was voluntary and peaceful - local rulers adopted Indian culture for its prestige and usefulness in governance.",
+          "parts": [
+            {
+              "text": "What does the archaeological evidence of thousands of Roman coins in South India confirm about India's trade with Rome?",
+              "marks": "1"
+            },
+            {
+              "text": "Name one monument in Southeast Asia that demonstrates India's cultural influence, and state which religion it was originally dedicated to.",
+              "marks": "1"
+            },
+            {
+              "text": "How did India's trade with Southeast Asia create lasting cultural connections beyond economic exchange? Explain with evidence from the passage.",
+              "marks": "2"
+            }
+          ],
+          "places": [],
+          "passageTitle": "INDIA AND THE WORLD — TRADE, CULTURE AND KNOWLEDGE (1900 BCE-1200 CE):"
+        },
+        {
+          "id": "my5u8v4n-947rc1",
+          "kind": "map",
+          "text": "Two places (A) and (B) have been marked on the given political outline of a map of India. Identify them based on the information given below: ",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [
+            {
+              "text": "Identify (A): The South Indian port city on the eastern coast (near modern Puducherry) confirmed as a major Indo-Roman trading centre through excavations of Roman pottery, amphorae and coins.",
+              "marks": "1"
+            },
+            {
+              "text": "Identify (B): The site in Rajasthan of one of India's largest hill forts, spread over 700 acres, associated with Rajput valour and used as a seat of defence and administration in medieval India.",
+              "marks": "1"
+            }
+          ],
+          "places": []
+        }
+      ],
+      "geography": [
+        {
+          "id": "my5twsxt-174lmg",
+          "kind": "mcq-simple",
+          "text": "Which of the following CORRECTLY identifies a feature of oceans that makes them vital for regulating Earth's climate?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Oceans reflect all sunlight, preventing the Earth from warming",
+            "(B) Oceans absorb large amounts of carbon dioxide and heat, acting as carbon sinks and heat reservoirs that moderate global temperature",
+            "(C) Oceans produce oxygen only in deepwater zones where sunlight cannot penetrate",
+            "(D) Ocean currents are caused exclusively by wind and have no role in redistributing heat"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-p22isr",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "assertion": "Coral reefs are called the 'rainforests of the sea' because they support an extraordinarily high proportion of marine biodiversity.",
+          "reason": "Coral reefs are threatened by rising ocean temperatures due to climate change, which causes coral bleaching and mass die-offs.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-lw7lu5",
+          "kind": "mcq-match",
+          "text": "Which of the following pairs is CORRECTLY matched?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "(A) Phytoplankton",
+              "right": "Large marine mammals that migrate between polar and tropical waters"
+            },
+            {
+              "left": "(B) Mangroves",
+              "right": "Salt-tolerant coastal forests that protect shorelines from erosion and provide nursery habitat for fish"
+            },
+            {
+              "left": "(C) Deep-sea trenches",
+              "right": "Zones of the ocean where photosynthesis is most productive due to abundant sunlight"
+            },
+            {
+              "left": "(D) Ocean acidification",
+              "right": "The cooling of oceans caused by melting polar ice caps"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 4
+        },
+        {
+          "id": "my5twsxt-2tw49z",
+          "kind": "mcq-simple",
+          "text": "The Coriolis Effect influences ocean currents and atmospheric circulation. In the Southern Hemisphere, subtropical ocean gyres generally rotate in which direction?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Clockwise",
+            "(B) Anti-clockwise",
+            "(C) Towards the equator only",
+            "(D) Towards the poles only"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5twsxt-wtr9v0",
+          "kind": "mcq-simple",
+          "text": "Identify the correct option to fill in the empty boxes in the sequence below (Coral Reef -> Primary Threat: ? / Conservation Measure: Marine protected areas and reducing CO2 emissions; Mangrove Forest -> Primary Threat: Coastal development and deforestation / Conservation Measure: ?):",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Ocean warming and acidification; Reducing global CO2 emissions and restoring coral reefs",
+            "(B) Overfishing; Banning all marine fishing permanently",
+            "(C) Desertification; Afforestation of inland forests",
+            "(D) El Niño; Constructing coastal seawalls"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-vbedq0",
+          "kind": "mcq-simple",
+          "text": "Which of the following statements BEST explains why phytoplankton are considered the foundation of most marine food webs?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) They are the largest organisms in the ocean and provide shelter for smaller species",
+            "(B) They photosynthesise using sunlight, producing oxygen and organic matter that forms the base of the food chain",
+            "(C) They migrate between deep and shallow water, distributing nutrients throughout the ocean",
+            "(D) They decompose dead marine organisms returning nutrients to the ocean floor"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-ozu7d4",
+          "kind": "vsa",
+          "text": "Suggest any two specific measures that individuals and governments can take to protect ocean ecosystems, and briefly explain how each measure helps.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-jrmfqg",
+          "kind": "la-choice",
+          "text": "The tsunami early warning system depends on both technology and people. Describe the four stages of the system and explain why public awareness and training are as important as the technology in saving lives.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"Life on Earth depends on a complex web of ecosystems, each uniquely adapted to its environment, yet all threatened by similar human-caused pressures.\" Examine this statement with reference to any two contrasting ecosystems.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-i5u7o2",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "OCEANS UNDER THREAT - A CRISIS OF HUMAN MAKING: The world's oceans cover more than 70% of the Earth's surface and are fundamental to life on our planet. They produce over 50% of the oxygen we breathe, absorb approximately 30% of the carbon dioxide emitted by human activities, and regulate global temperature by storing and redistributing heat through ocean currents. The ocean supports billions of people's livelihoods through fishing, tourism, trade and coastal agriculture. However, oceans face an unprecedented crisis. Plastic pollution - approximately 8 million tonnes of plastic enter the ocean every year - chokes marine life and forms massive garbage patches in the Pacific Ocean. Rising sea temperatures, caused by global warming, lead to coral bleaching, the destruction of coral reefs that support nearly 25% of all marine species. Ocean acidification - caused by the absorption of excess CO2 - weakens the shells and skeletons of marine organisms. Overfishing has depleted fish populations in many areas. Scientists warn that without immediate and decisive action, these combined threats could cause irreversible damage to ocean ecosystems within decades, with catastrophic consequences for all life on Earth.",
+          "parts": [
+            {
+              "text": "According to the passage, what TWO vital functions do oceans perform that make them essential for life on Earth?",
+              "marks": "1"
+            },
+            {
+              "text": "What is ocean acidification and what causes it, according to the passage?",
+              "marks": "1"
+            },
+            {
+              "text": "Identify any TWO specific threats to ocean ecosystems described in the passage, and for each, suggest one conservation measure.",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-af8q9x",
+          "kind": "map",
+          "text": "On the given outline map, locate and label the following:",
+          "marks": "3",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [
+            {
+              "text": "Locate and label Similipal Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            },
+            {
+              "text": "Locate and label Pachmarhi Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            },
+            {
+              "text": "Locate and label Seshachalam Hills Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            },
+            {
+              "text": "Locate and label Nilgiri Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            }
+          ],
+          "places": [
+            "Similipal Biosphere Reserve",
+            "Pachmarhi Biosphere Reserve",
+            "Seshachalam Hills Biosphere Reserve",
+            "Nilgiri Biosphere Reserve"
+          ]
+        },
+        {
+          "id": "my5u0zex-nk2f13",
+          "kind": "mcq-simple",
+          "text": "Which of the following CORRECTLY identifies a feature of oceans that makes them vital for regulating Earth's climate?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Oceans reflect all sunlight, preventing the Earth from warming",
+            "(B) Oceans absorb large amounts of carbon dioxide and heat, acting as carbon sinks and heat reservoirs that moderate global temperature",
+            "(C) Oceans produce oxygen only in deepwater zones where sunlight cannot penetrate",
+            "(D) Ocean currents are caused exclusively by wind and have no role in redistributing heat"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-rsi148",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "assertion": "Coral reefs are called the 'rainforests of the sea' because they support an extraordinarily high proportion of marine biodiversity.",
+          "reason": "Coral reefs are threatened by rising ocean temperatures due to climate change, which causes coral bleaching and mass die-offs.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-sgklv0",
+          "kind": "mcq-match",
+          "text": "Which of the following pairs is CORRECTLY matched?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)",
+            "(D)"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "(A) Phytoplankton",
+              "right": "Large marine mammals that migrate between polar and tropical waters"
+            },
+            {
+              "left": "(B) Mangroves",
+              "right": "Salt-tolerant coastal forests that protect shorelines from erosion and provide nursery habitat for fish"
+            },
+            {
+              "left": "(C) Deep-sea trenches",
+              "right": "Zones of the ocean where photosynthesis is most productive due to abundant sunlight"
+            },
+            {
+              "left": "(D) Ocean acidification",
+              "right": "The cooling of oceans caused by melting polar ice caps"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 4
+        },
+        {
+          "id": "my5u0zex-8oi4eq",
+          "kind": "mcq-simple",
+          "text": "The Coriolis Effect influences ocean currents and atmospheric circulation. In the Southern Hemisphere, subtropical ocean gyres generally rotate in which direction?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Clockwise",
+            "(B) Anti-clockwise",
+            "(C) Towards the equator only",
+            "(D) Towards the poles only"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u0zex-w3y274",
+          "kind": "mcq-simple",
+          "text": "Identify the correct option to fill in the empty boxes in the sequence below (Coral Reef -> Primary Threat: ? / Conservation Measure: Marine protected areas and reducing CO2 emissions; Mangrove Forest -> Primary Threat: Coastal development and deforestation / Conservation Measure: ?):",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Ocean warming and acidification; Reducing global CO2 emissions and restoring coral reefs",
+            "(B) Overfishing; Banning all marine fishing permanently",
+            "(C) Desertification; Afforestation of inland forests",
+            "(D) El Niño; Constructing coastal seawalls"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-twm32w",
+          "kind": "mcq-simple",
+          "text": "Which of the following statements BEST explains why phytoplankton are considered the foundation of most marine food webs?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) They are the largest organisms in the ocean and provide shelter for smaller species",
+            "(B) They photosynthesise using sunlight, producing oxygen and organic matter that forms the base of the food chain",
+            "(C) They migrate between deep and shallow water, distributing nutrients throughout the ocean",
+            "(D) They decompose dead marine organisms returning nutrients to the ocean floor"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-q3wo39",
+          "kind": "vsa",
+          "text": "Suggest any two specific measures that individuals and governments can take to protect ocean ecosystems, and briefly explain how each measure helps.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-4u9gi3",
+          "kind": "la-choice",
+          "text": "The tsunami early warning system depends on both technology and people. Describe the four stages of the system and explain why public awareness and training are as important as the technology in saving lives.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"Life on Earth depends on a complex web of ecosystems, each uniquely adapted to its environment, yet all threatened by similar human-caused pressures.\" Examine this statement with reference to any two contrasting ecosystems.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-e4v6ju",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "OCEANS UNDER THREAT - A CRISIS OF HUMAN MAKING: The world's oceans cover more than 70% of the Earth's surface and are fundamental to life on our planet. They produce over 50% of the oxygen we breathe, absorb approximately 30% of the carbon dioxide emitted by human activities, and regulate global temperature by storing and redistributing heat through ocean currents. The ocean supports billions of people's livelihoods through fishing, tourism, trade and coastal agriculture. However, oceans face an unprecedented crisis. Plastic pollution - approximately 8 million tonnes of plastic enter the ocean every year - chokes marine life and forms massive garbage patches in the Pacific Ocean. Rising sea temperatures, caused by global warming, lead to coral bleaching, the destruction of coral reefs that support nearly 25% of all marine species. Ocean acidification - caused by the absorption of excess CO2 - weakens the shells and skeletons of marine organisms. Overfishing has depleted fish populations in many areas. Scientists warn that without immediate and decisive action, these combined threats could cause irreversible damage to ocean ecosystems within decades, with catastrophic consequences for all life on Earth.",
+          "parts": [
+            {
+              "text": "According to the passage, what TWO vital functions do oceans perform that make them essential for life on Earth?",
+              "marks": "1"
+            },
+            {
+              "text": "What is ocean acidification and what causes it, according to the passage?",
+              "marks": "1"
+            },
+            {
+              "text": "Identify any TWO specific threats to ocean ecosystems described in the passage, and for each, suggest one conservation measure.",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-3ax0f8",
+          "kind": "map",
+          "text": "On the given outline map, locate and label the following:",
+          "marks": "3",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [
+            {
+              "text": "Locate and label Similipal Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            },
+            {
+              "text": "Locate and label Pachmarhi Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            },
+            {
+              "text": "Locate and label Seshachalam Hills Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            },
+            {
+              "text": "Locate and label Nilgiri Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            }
+          ],
+          "places": [
+            "Similipal Biosphere Reserve",
+            "Pachmarhi Biosphere Reserve",
+            "Seshachalam Hills Biosphere Reserve",
+            "Nilgiri Biosphere Reserve"
+          ]
+        },
+        {
+          "id": "my5u7zdj-cx14ac",
+          "kind": "mcq-simple",
+          "text": "Which of the following CORRECTLY identifies a feature of oceans that makes them vital for regulating Earth's climate?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Oceans reflect all sunlight, preventing the Earth from warming",
+            "Oceans absorb large amounts of carbon dioxide and heat, acting as carbon sinks and heat reservoirs that moderate global temperature",
+            "Oceans produce oxygen only in deepwater zones where sunlight cannot penetrate",
+            "Ocean currents are caused exclusively by wind and have no role in redistributing heat"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-sg47m6",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(A) is true, but (R) is false.",
+            "(A) is false, but (R) is true."
+          ],
+          "assertion": "Coral reefs are called the 'rainforests of the sea' because they support an extraordinarily high proportion of marine biodiversity.",
+          "reason": "Coral reefs are threatened by rising ocean temperatures due to climate change, which causes coral bleaching and mass die-offs.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-42ufcx",
+          "kind": "mcq-match",
+          "text": "Which of the following pairs is CORRECTLY matched?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "(A) Phytoplankton",
+              "right": "Large marine mammals that migrate between polar and tropical waters"
+            },
+            {
+              "left": "(B) Mangroves",
+              "right": "Salt-tolerant coastal forests that protect shorelines from erosion and provide nursery habitat for fish"
+            },
+            {
+              "left": "(C) Deep-sea trenches",
+              "right": "Zones of the ocean where photosynthesis is most productive due to abundant sunlight"
+            },
+            {
+              "left": "(D) Ocean acidification",
+              "right": "The cooling of oceans caused by melting polar ice caps"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 4
+        },
+        {
+          "id": "my5u7zdj-mo8p8q",
+          "kind": "mcq-simple",
+          "text": "The Coriolis Effect influences ocean currents and atmospheric circulation. In the Southern Hemisphere, subtropical ocean gyres generally rotate in which direction?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Clockwise",
+            "Anti-clockwise",
+            "Towards the equator only",
+            "Towards the poles only"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u7zdj-73bsln",
+          "kind": "mcq-simple",
+          "text": "Identify the correct option to fill in the empty boxes in the sequence below (Coral Reef -> Primary Threat: ? / Conservation Measure: Marine protected areas and reducing CO2 emissions; Mangrove Forest -> Primary Threat: Coastal development and deforestation / Conservation Measure: ?):",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Ocean warming and acidification; Reducing global CO2 emissions and restoring coral reefs",
+            "Overfishing; Banning all marine fishing permanently",
+            "Desertification; Afforestation of inland forests",
+            "El Niño; Constructing coastal seawalls"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-3lf766",
+          "kind": "mcq-simple",
+          "text": "Which of the following statements BEST explains why phytoplankton are considered the foundation of most marine food webs?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "They are the largest organisms in the ocean and provide shelter for smaller species",
+            "They photosynthesise using sunlight, producing oxygen and organic matter that forms the base of the food chain",
+            "They migrate between deep and shallow water, distributing nutrients throughout the ocean",
+            "They decompose dead marine organisms returning nutrients to the ocean floor"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-t6yip8",
+          "kind": "vsa",
+          "text": "Suggest any two specific measures that individuals and governments can take to protect ocean ecosystems, and briefly explain how each measure helps.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-o4og6z",
+          "kind": "la-choice",
+          "text": "The tsunami early warning system depends on both technology and people. Describe the four stages of the system and explain why public awareness and training are as important as the technology in saving lives.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"Life on Earth depends on a complex web of ecosystems, each uniquely adapted to its environment, yet all threatened by similar human-caused pressures.\" Examine this statement with reference to any two contrasting ecosystems.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-4jlwnq",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "OCEANS UNDER THREAT - A CRISIS OF HUMAN MAKING: The world's oceans cover more than 70% of the Earth's surface and are fundamental to life on our planet. They produce over 50% of the oxygen we breathe, absorb approximately 30% of the carbon dioxide emitted by human activities, and regulate global temperature by storing and redistributing heat through ocean currents. The ocean supports billions of people's livelihoods through fishing, tourism, trade and coastal agriculture. However, oceans face an unprecedented crisis. Plastic pollution - approximately 8 million tonnes of plastic enter the ocean every year - chokes marine life and forms massive garbage patches in the Pacific Ocean. Rising sea temperatures, caused by global warming, lead to coral bleaching, the destruction of coral reefs that support nearly 25% of all marine species. Ocean acidification - caused by the absorption of excess CO2 - weakens the shells and skeletons of marine organisms. Overfishing has depleted fish populations in many areas. Scientists warn that without immediate and decisive action, these combined threats could cause irreversible damage to ocean ecosystems within decades, with catastrophic consequences for all life on Earth.",
+          "parts": [
+            {
+              "text": "According to the passage, what TWO vital functions do oceans perform that make them essential for life on Earth?",
+              "marks": "1"
+            },
+            {
+              "text": "What is ocean acidification and what causes it, according to the passage?",
+              "marks": "1"
+            },
+            {
+              "text": "Identify any TWO specific threats to ocean ecosystems described in the passage, and for each, suggest one conservation measure.",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-lomd0c",
+          "kind": "map",
+          "text": "On the given outline map, locate and label the following:",
+          "marks": "3",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [
+            {
+              "text": "Locate and label Similipal Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            },
+            {
+              "text": "Locate and label Pachmarhi Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            },
+            {
+              "text": "Locate and label Seshachalam Hills Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            },
+            {
+              "text": "Locate and label Nilgiri Biosphere Reserve on the outline map of India.",
+              "marks": "1"
+            }
+          ],
+          "places": [
+            "Similipal Biosphere Reserve",
+            "Pachmarhi Biosphere Reserve",
+            "Seshachalam Hills Biosphere Reserve",
+            "Nilgiri Biosphere Reserve"
+          ]
+        },
+        {
+          "id": "my5u8v4n-mrocbc",
+          "kind": "mcq-simple",
+          "text": "Which of the following CORRECTLY identifies a feature of oceans that makes them vital for regulating Earth's climate?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Oceans reflect all sunlight, preventing the Earth from warming",
+            "Oceans absorb large amounts of carbon dioxide and heat, acting as carbon sinks and heat reservoirs that moderate global temperature",
+            "Oceans produce oxygen only in deepwater zones where sunlight cannot penetrate",
+            "Ocean currents are caused exclusively by wind and have no role in redistributing heat"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-91i7gp",
+          "kind": "mcq-reasoning",
+          "text": "Two statements are given below — Assertion (A) and Reason (R). Read both and choose the correct option: ",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "Both (A) and (R) are true, but (R) is not correct explanation of (A).",
+            "(A) is true, but (R) is false.",
+            "(A) is false, but (R) is true."
+          ],
+          "assertion": "Coral reefs are called the 'rainforests of the sea' because they support an extraordinarily high proportion of marine biodiversity.",
+          "reason": "Coral reefs are threatened by rising ocean temperatures due to climate change, which causes coral bleaching and mass die-offs.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-rgkslz",
+          "kind": "mcq-correct-pair",
+          "text": "Which of the following pairs is CORRECTLY matched?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [
+            {
+              "left": "Phytoplankton",
+              "right": "Large marine mammals that migrate between polar and tropical waters"
+            },
+            {
+              "left": "Mangroves",
+              "right": "Salt-tolerant coastal forests that protect shorelines from erosion and provide nursery habitat for fish"
+            },
+            {
+              "left": "Deep-sea trenches",
+              "right": "Zones of the ocean where photosynthesis is most productive due to abundant sunlight"
+            },
+            {
+              "left": "Ocean acidification",
+              "right": "The cooling of oceans caused by melting polar ice caps"
+            }
+          ],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 4
+        },
+        {
+          "id": "my5u8v4n-66wof9",
+          "kind": "mcq-simple",
+          "text": "The Coriolis Effect influences ocean currents and atmospheric circulation. In the Southern Hemisphere, subtropical ocean gyres generally rotate in which direction?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Clockwise",
+            "Anti-clockwise",
+            "Towards the equator only",
+            "Towards the poles only"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u8v4n-e3iia3",
+          "kind": "mcq-sequence",
+          "text": "Identify the correct option to fill in the empty boxes in the sequence below:",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Ocean warming and acidification; Reducing global CO2 emissions and restoring coral reefs",
+            "Overfishing; Banning all marine fishing permanently",
+            "Desertification; Afforestation of inland forests",
+            "El Niño; Constructing coastal seawalls"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1,
+          "tableHeaders": [
+            "Ecosystem",
+            "Primary Threat",
+            "Conservation Measure"
+          ],
+          "tableRows": [
+            [
+              "Coral Reef",
+              "?",
+              "Marine protected areas and reducing CO2 emissions"
+            ],
+            [
+              "Mangrove Forest",
+              "Coastal development and deforestation",
+              "?"
+            ]
+          ]
+        },
+        {
+          "id": "my5u8v4n-6u944w",
+          "kind": "mcq-simple",
+          "text": "Which of the following statements BEST explains why phytoplankton are considered the foundation of most marine food webs?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "They are the largest organisms in the ocean and provide shelter for smaller species",
+            "They photosynthesise using sunlight, producing oxygen and organic matter that forms the base of the food chain",
+            "They migrate between deep and shallow water, distributing nutrients throughout the ocean",
+            "They decompose dead marine organisms returning nutrients to the ocean floor"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-9a1ks6",
+          "kind": "vsa",
+          "text": "Suggest any two specific measures that individuals and governments can take to protect ocean ecosystems, and briefly explain how each measure helps.",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-5v7tz1",
+          "kind": "la-choice",
+          "text": "(a) The tsunami early warning system depends on both technology and people. Describe the four stages of the system and explain why public awareness and training are as important as the technology in saving lives.",
+          "marks": "5",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "(b) \"Life on Earth depends on a complex web of ecosystems, each uniquely adapted to its environment, yet all threatened by similar human-caused pressures.\" Examine this statement with reference to any two contrasting ecosystems.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-ez2srh",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "The world's oceans cover more than 70% of the Earth's surface and are fundamental to life on our planet. They produce over 50% of the oxygen we breathe, absorb approximately 30% of the carbon dioxide emitted by human activities, and regulate global temperature by storing and redistributing heat through ocean currents. The ocean supports billions of people's livelihoods through fishing, tourism, trade and coastal agriculture. However, oceans face an unprecedented crisis. Plastic pollution - approximately 8 million tonnes of plastic enter the ocean every year - chokes marine life and forms massive garbage patches in the Pacific Ocean. Rising sea temperatures, caused by global warming, lead to coral bleaching, the destruction of coral reefs that support nearly 25% of all marine species. Ocean acidification - caused by the absorption of excess CO2 - weakens the shells and skeletons of marine organisms. Overfishing has depleted fish populations in many areas. Scientists warn that without immediate and decisive action, these combined threats could cause irreversible damage to ocean ecosystems within decades, with catastrophic consequences for all life on Earth.",
+          "parts": [
+            {
+              "text": "According to the passage, what TWO vital functions do oceans perform that make them essential for life on Earth?",
+              "marks": "1"
+            },
+            {
+              "text": "What is ocean acidification and what causes it, according to the passage?",
+              "marks": "1"
+            },
+            {
+              "text": "Identify any TWO specific threats to ocean ecosystems described in the passage, and for each, suggest one conservation measure.",
+              "marks": "2"
+            }
+          ],
+          "places": [],
+          "passageTitle": "OCEANS UNDER THREAT - A CRISIS OF HUMAN MAKING"
+        },
+        {
+          "id": "my5u8v4n-eugqob",
+          "kind": "map",
+          "text": "On the given outline map, locate and label the following:",
+          "marks": "3",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [
+            "Similipal Biosphere Reserve",
+            "Pachmarhi Biosphere Reserve",
+            "Seshachalam Hills Biosphere Reserve",
+            "Nilgiri Biosphere Reserve"
+          ]
+        }
+      ],
+      "political-science": [
+        {
+          "id": "my5twsxt-g15ho8",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "assertion": "Kautilya considered Danda (discipline/force) essential for the functioning of a well governed state.",
+          "reason": "Without Danda, society would experience matsya nyaya where the powerful exploit the weak, creating lawlessness and injustice.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-ah7fxm",
+          "kind": "mcq-simple",
+          "text": "Which Part of the Indian Constitution protects citizens from the arbitrary use of state power?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Part I - The Union and its Territory",
+            "(B) Part III - Fundamental Rights",
+            "(C) Part IV - Directive Principles of State Policy",
+            "(D) Part IX - Panchayats"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-5j67gl",
+          "kind": "mcq-simple",
+          "text": "A police officer arrests a citizen without any lawful justification. This is an example of the misuse of which type of authority?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Functional authority",
+            "(B) Welfare-oriented authority",
+            "(C) Traditional authority",
+            "(D) Sensitive authority"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5twsxt-1w46o6",
+          "kind": "mcq-simple",
+          "text": "Programmes like MGNREGA, MPM POSHAN and Ayushman Bharat are examples of which type of authority in a modern democratic state?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Functional authority",
+            "(B) Sensitive authority",
+            "(C) Welfare-oriented authority",
+            "(D) Colonial authority"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5twsxt-iw5j4o",
+          "kind": "vsa",
+          "text": "\"Danda without Nyaya is oppression, and Nyaya without Danda is impractical.\" Explain what this statement means and why both are considered essential for good governance in Indian political thought.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-zfw073",
+          "kind": "vsa",
+          "text": "State two ways in which citizens can actively hold authority accountable in a democracy. Give one specific example for each.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-t4nga8",
+          "kind": "sa",
+          "text": "Trace the evolution of authority structures in India from the ancient period through the colonial period to post-independence democratic governance in three distinct stages.",
+          "marks": "3",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-qcvpx2",
+          "kind": "la-choice",
+          "text": "\"Authority without justice is like a body without a soul.\" Evaluate this statement in the light of Indian political thought (Kautilya's Arthashastra and Shukraniti) and the Indian Constitution.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"In a democracy, authority without accountability is tyranny.\" Justify this statement with reference to India's democratic institutions - elections, the judiciary, Parliament and citizens' tools like RTI and PIL.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-90pt1q",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "AUTHORITY, JUSTICE AND SECURITY IN THE INDIAN CONSTITUTION: After independence in 1947, India adopted a democratic Constitution in 1950 that fundamentally redefined the concept of authority. The Preamble of the Indian Constitution begins with 'We, the People of India', establishing that all authority in a democracy flows from the people, not from any king, colonial power or single institution. The Constitution promises social, economic and political justice to all citizens. Fundamental Rights (Part III) protect individuals from arbitrary state action, while Directive Principles (Part IV) guide the state toward equitable policies such as equal pay, right to work and protection of weaker sections. The Rule of Law is a core constitutional principle: no person, including the government, is above the law. The judiciary acts as an independent check on both the legislature and the executive. Citizens play a central role in this system by voting in elections, using the Right to Information (RTI) Act and approaching courts through Public Interest Litigations (PILs). This constitutional framework echoes the ancient Indian principle articulated by Kautilya 'praja sukhe sukham' (in the happiness of the people lies the ruler's happiness) - showing that the idea that authority must serve the welfare of citizens is deeply rooted in India's civilisational tradition.",
+          "parts": [
+            {
+              "text": "What does the phrase 'We, the People of India' in the Preamble signify about the source of authority in a democratic state?",
+              "marks": "1"
+            },
+            {
+              "text": "How does the Indian Constitution protect citizens from arbitrary state action and ensure justice?",
+              "marks": "1"
+            },
+            {
+              "text": "The passage connects the Constitution's principles to Kautilya's ancient concept of 'praja sukhe sukham'. How does this continuity between ancient and modern thought demonstrate the enduring nature of India's approach to governance? Explain.",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-c1jq37",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "assertion": "Kautilya considered Danda (discipline/force) essential for the functioning of a well governed state.",
+          "reason": "Without Danda, society would experience matsya nyaya where the powerful exploit the weak, creating lawlessness and injustice.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-82ox86",
+          "kind": "mcq-simple",
+          "text": "Which Part of the Indian Constitution protects citizens from the arbitrary use of state power?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Part I - The Union and its Territory",
+            "(B) Part III - Fundamental Rights",
+            "(C) Part IV - Directive Principles of State Policy",
+            "(D) Part IX - Panchayats"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-18caqu",
+          "kind": "mcq-simple",
+          "text": "A police officer arrests a citizen without any lawful justification. This is an example of the misuse of which type of authority?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Functional authority",
+            "(B) Welfare-oriented authority",
+            "(C) Traditional authority",
+            "(D) Sensitive authority"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u0zex-452gcr",
+          "kind": "mcq-simple",
+          "text": "Programmes like MGNREGA, MPM POSHAN and Ayushman Bharat are examples of which type of authority in a modern democratic state?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Functional authority",
+            "(B) Sensitive authority",
+            "(C) Welfare-oriented authority",
+            "(D) Colonial authority"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u0zex-6cm1sk",
+          "kind": "vsa",
+          "text": "\"Danda without Nyaya is oppression, and Nyaya without Danda is impractical.\" Explain what this statement means and why both are considered essential for good governance in Indian political thought.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-ab7qq9",
+          "kind": "vsa",
+          "text": "State two ways in which citizens can actively hold authority accountable in a democracy. Give one specific example for each.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-8dtphz",
+          "kind": "sa",
+          "text": "Trace the evolution of authority structures in India from the ancient period through the colonial period to post-independence democratic governance in three distinct stages.",
+          "marks": "3",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-a56kxa",
+          "kind": "la-choice",
+          "text": "\"Authority without justice is like a body without a soul.\" Evaluate this statement in the light of Indian political thought (Kautilya's Arthashastra and Shukraniti) and the Indian Constitution.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"In a democracy, authority without accountability is tyranny.\" Justify this statement with reference to India's democratic institutions - elections, the judiciary, Parliament and citizens' tools like RTI and PIL.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-cvl64k",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "AUTHORITY, JUSTICE AND SECURITY IN THE INDIAN CONSTITUTION: After independence in 1947, India adopted a democratic Constitution in 1950 that fundamentally redefined the concept of authority. The Preamble of the Indian Constitution begins with 'We, the People of India', establishing that all authority in a democracy flows from the people, not from any king, colonial power or single institution. The Constitution promises social, economic and political justice to all citizens. Fundamental Rights (Part III) protect individuals from arbitrary state action, while Directive Principles (Part IV) guide the state toward equitable policies such as equal pay, right to work and protection of weaker sections. The Rule of Law is a core constitutional principle: no person, including the government, is above the law. The judiciary acts as an independent check on both the legislature and the executive. Citizens play a central role in this system by voting in elections, using the Right to Information (RTI) Act and approaching courts through Public Interest Litigations (PILs). This constitutional framework echoes the ancient Indian principle articulated by Kautilya 'praja sukhe sukham' (in the happiness of the people lies the ruler's happiness) - showing that the idea that authority must serve the welfare of citizens is deeply rooted in India's civilisational tradition.",
+          "parts": [
+            {
+              "text": "What does the phrase 'We, the People of India' in the Preamble signify about the source of authority in a democratic state?",
+              "marks": "1"
+            },
+            {
+              "text": "How does the Indian Constitution protect citizens from arbitrary state action and ensure justice?",
+              "marks": "1"
+            },
+            {
+              "text": "The passage connects the Constitution's principles to Kautilya's ancient concept of 'praja sukhe sukham'. How does this continuity between ancient and modern thought demonstrate the enduring nature of India's approach to governance? Explain.",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-79zex7",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(A) is true, but (R) is false.",
+            "(A) is false, but (R) is true."
+          ],
+          "assertion": "Kautilya considered Danda (discipline/force) essential for the functioning of a well governed state.",
+          "reason": "Without Danda, society would experience matsya nyaya where the powerful exploit the weak, creating lawlessness and injustice.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-cz7y0u",
+          "kind": "mcq-simple",
+          "text": "Which Part of the Indian Constitution protects citizens from the arbitrary use of state power?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Part I - The Union and its Territory",
+            "Part III - Fundamental Rights",
+            "Part IV - Directive Principles of State Policy",
+            "Part IX - Panchayats"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-0xsvbl",
+          "kind": "mcq-simple",
+          "text": "A police officer arrests a citizen without any lawful justification. This is an example of the misuse of which type of authority?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Functional authority",
+            "Welfare-oriented authority",
+            "Traditional authority",
+            "Sensitive authority"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u7zdj-17kxkh",
+          "kind": "mcq-simple",
+          "text": "Programmes like MGNREGA, MPM POSHAN and Ayushman Bharat are examples of which type of authority in a modern democratic state?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Functional authority",
+            "Sensitive authority",
+            "Welfare-oriented authority",
+            "Colonial authority"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u7zdj-kkxlz3",
+          "kind": "vsa",
+          "text": "\"Danda without Nyaya is oppression, and Nyaya without Danda is impractical.\" Explain what this statement means and why both are considered essential for good governance in Indian political thought.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-v0wh9a",
+          "kind": "vsa",
+          "text": "State two ways in which citizens can actively hold authority accountable in a democracy. Give one specific example for each.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-g30efb",
+          "kind": "sa",
+          "text": "Trace the evolution of authority structures in India from the ancient period through the colonial period to post-independence democratic governance in three distinct stages.",
+          "marks": "3",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-bwnfqp",
+          "kind": "la-choice",
+          "text": "\"Authority without justice is like a body without a soul.\" Evaluate this statement in the light of Indian political thought (Kautilya's Arthashastra and Shukraniti) and the Indian Constitution.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"In a democracy, authority without accountability is tyranny.\" Justify this statement with reference to India's democratic institutions - elections, the judiciary, Parliament and citizens' tools like RTI and PIL.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-3pua23",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "AUTHORITY, JUSTICE AND SECURITY IN THE INDIAN CONSTITUTION: After independence in 1947, India adopted a democratic Constitution in 1950 that fundamentally redefined the concept of authority. The Preamble of the Indian Constitution begins with 'We, the People of India', establishing that all authority in a democracy flows from the people, not from any king, colonial power or single institution. The Constitution promises social, economic and political justice to all citizens. Fundamental Rights (Part III) protect individuals from arbitrary state action, while Directive Principles (Part IV) guide the state toward equitable policies such as equal pay, right to work and protection of weaker sections. The Rule of Law is a core constitutional principle: no person, including the government, is above the law. The judiciary acts as an independent check on both the legislature and the executive. Citizens play a central role in this system by voting in elections, using the Right to Information (RTI) Act and approaching courts through Public Interest Litigations (PILs). This constitutional framework echoes the ancient Indian principle articulated by Kautilya 'praja sukhe sukham' (in the happiness of the people lies the ruler's happiness) - showing that the idea that authority must serve the welfare of citizens is deeply rooted in India's civilisational tradition.",
+          "parts": [
+            {
+              "text": "What does the phrase 'We, the People of India' in the Preamble signify about the source of authority in a democratic state?",
+              "marks": "1"
+            },
+            {
+              "text": "How does the Indian Constitution protect citizens from arbitrary state action and ensure justice?",
+              "marks": "1"
+            },
+            {
+              "text": "The passage connects the Constitution's principles to Kautilya's ancient concept of 'praja sukhe sukham'. How does this continuity between ancient and modern thought demonstrate the enduring nature of India's approach to governance? Explain.",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-x1ndqm",
+          "kind": "mcq-reasoning",
+          "text": "Two statements are given below — Assertion (A) and Reason (R). Read both and choose the correct option: ",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "Both (A) and (R) are true, but (R) is not correct explanation of (A).",
+            "(A) is true, but (R) is false.",
+            "(A) is false, but (R) is true."
+          ],
+          "assertion": "Kautilya considered Danda (discipline/force) essential for the functioning of a well governed state.",
+          "reason": "Without Danda, society would experience matsya nyaya where the powerful exploit the weak, creating lawlessness and injustice.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-tq80go",
+          "kind": "mcq-simple",
+          "text": "Which Part of the Indian Constitution protects citizens from the arbitrary use of state power?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Part I - The Union and its Territory",
+            "Part III - Fundamental Rights",
+            "Part IV - Directive Principles of State Policy",
+            "Part IX - Panchayats"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-weiht3",
+          "kind": "mcq-simple",
+          "text": "A police officer arrests a citizen without any lawful justification. This is an example of the misuse of which type of authority?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Functional authority",
+            "Welfare-oriented authority",
+            "Traditional authority",
+            "Sensitive authority"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u8v4n-2ayw8c",
+          "kind": "mcq-simple",
+          "text": "Programmes like MGNREGA, MPM POSHAN and Ayushman Bharat are examples of which type of authority in a modern democratic state?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Functional authority",
+            "Sensitive authority",
+            "Welfare-oriented authority",
+            "Colonial authority"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u8v4n-uq1emt",
+          "kind": "vsa",
+          "text": "\"Danda without Nyaya is oppression, and Nyaya without Danda is impractical.\" Explain what this statement means and why both are considered essential for good governance in Indian political thought.",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-jz4xut",
+          "kind": "vsa",
+          "text": "State two ways in which citizens can actively hold authority accountable in a democracy. Give one specific example for each.",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-bf6gmm",
+          "kind": "sa",
+          "text": "Trace the evolution of authority structures in India from the ancient period through the colonial period to post-independence democratic governance in three distinct stages.",
+          "marks": "3",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-w49sql",
+          "kind": "la-choice",
+          "text": "(a) \"Authority without justice is like a body without a soul.\" Evaluate this statement in the light of Indian political thought (Kautilya's Arthashastra and Shukraniti) and the Indian Constitution.",
+          "marks": "5",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "(b) \"In a democracy, authority without accountability is tyranny.\" Justify this statement with reference to India's democratic institutions - elections, the judiciary, Parliament and citizens' tools like RTI and PIL.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-li10ce",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "After independence in 1947, India adopted a democratic Constitution in 1950 that fundamentally redefined the concept of authority. The Preamble of the Indian Constitution begins with 'We, the People of India', establishing that all authority in a democracy flows from the people, not from any king, colonial power or single institution. The Constitution promises social, economic and political justice to all citizens. Fundamental Rights (Part III) protect individuals from arbitrary state action, while Directive Principles (Part IV) guide the state toward equitable policies such as equal pay, right to work and protection of weaker sections. The Rule of Law is a core constitutional principle: no person, including the government, is above the law. The judiciary acts as an independent check on both the legislature and the executive. Citizens play a central role in this system by voting in elections, using the Right to Information (RTI) Act and approaching courts through Public Interest Litigations (PILs). This constitutional framework echoes the ancient Indian principle articulated by Kautilya 'praja sukhe sukham' (in the happiness of the people lies the ruler's happiness) - showing that the idea that authority must serve the welfare of citizens is deeply rooted in India's civilisational tradition.",
+          "parts": [
+            {
+              "text": "What does the phrase 'We, the People of India' in the Preamble signify about the source of authority in a democratic state?",
+              "marks": "1"
+            },
+            {
+              "text": "How does the Indian Constitution protect citizens from arbitrary state action and ensure justice?",
+              "marks": "1"
+            },
+            {
+              "text": "The passage connects the Constitution's principles to Kautilya's ancient concept of 'praja sukhe sukham'. How does this continuity between ancient and modern thought demonstrate the enduring nature of India's approach to governance? Explain.",
+              "marks": "2"
+            }
+          ],
+          "places": [],
+          "passageTitle": "AUTHORITY, JUSTICE AND SECURITY IN THE INDIAN CONSTITUTION: "
+        }
+      ],
+      "economics": [
+        {
+          "id": "my5twsxt-gida1q",
+          "kind": "mcq-simple",
+          "text": "Which of the following BEST defines entrepreneurship?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Investing money in the stock market for returns",
+            "(B) Working as an employee in a large company",
+            "(C) Identifying a business opportunity, organising resources and taking financial risks to create a venture",
+            "(D) Receiving a government salary for public service"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-7jqlj8",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "assertion": "MSMEs are considered the backbone of India's economy.",
+          "reason": "MSMEs contribute approximately 30% of India's GDP, employ over 11 crore people and account for nearly 45% of India's total exports.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5twsxt-z6blw7",
+          "kind": "mcq-simple",
+          "text": "Observe the data table (Tiffin meal: ₹60 -> ₹72 (+20%); Auto-rickshaw fare: ₹20 -> ₹24 (+20%); Vegetable per kg: ₹40 -> ₹48 (+20%); School stationery set: ₹100 -> ₹120 (+20%)). Based on the data above, which economic phenomenon is being described?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Deflation",
+            "(B) Inflation",
+            "(C) Market failure",
+            "(D) Economic depression"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5twsxt-dgeiu2",
+          "kind": "mcq-simple",
+          "text": "A business has total assets of ₹18,000, a bank loan of ₹5,000 and money owed to a supplier of ₹3,000. What is the Owner's Capital?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) ₹5,000",
+            "(B) ₹10,000",
+            "(C) ₹8,000",
+            "(D) ₹13,000"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5twsxt-rqbilw",
+          "kind": "vsa",
+          "text": "\"A person earns a stable monthly income but still faces financial stress at the end of every month.\" Analyse the possible reasons for this situation.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-999rgv",
+          "kind": "la-choice",
+          "text": "Explain the role of MSMEs in promoting employment, innovation and inclusive growth in India. Use relevant data to support your answer.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "A person saves regularly but keeps all savings as idle cash for 5 years. Analyse how inflation affects their savings over time and explain why investing would be a better alternative.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-agj6i0",
+          "kind": "la-choice",
+          "text": "\"India's startup ecosystem has transformed the country into a global hub for innovation and entrepreneurship, supported by government initiatives like Startup India, Make in India, Digital India and Stand-Up India.\" Describe the key features of each initiative and explain how they together support the ecosystem.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"The unorganised sector is the backbone of the Indian economy despite its many challenges.\" Justify this statement by examining the sector's contribution to employment and GDP, the challenges faced by its workers, and at least two measures that can be taken to support them.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5twsxt-v7ndvx",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "FROM IDEA TO STARTUP - THE ENTREPRENEURIAL JOURNEY AND ITS CHALLENGES: In 2016, the Indian government launched the Startup India initiative to build a strong ecosystem for startups. The programme provides tax exemptions for 3 years, simplifies regulatory compliance and has created a Fund of Funds worth ₹10,000 crore to support startups through venture capital. Despite this strong government support, a report notes that nearly 90% of startups fail within the first five years due to lack of thorough market research, poor financial planning and inability to adapt to changing customer needs. Alongside the startup ecosystem, Micro, Small and Medium Enterprises (MSMEs) form the backbone of India's economy, contributing approximately 30% of GDP and employing over 11 crore people. The unorganised sector, which employs over 80% of India's workforce, provides essential services - from street vendors and domestic workers to small repair shops - that keep the economy functioning daily. Workers in this sector, however, face significant challenges: no formal employment contracts, low wages, no social security benefits and long working hours without legal protection.",
+          "parts": [
+            {
+              "text": "According to the passage, identify any TWO features of the Startup India initiative.",
+              "marks": "1"
+            },
+            {
+              "text": "According to the passage, state any TWO reasons why most startups fail within the first five years.",
+              "marks": "1"
+            },
+            {
+              "text": "Compare the role of MSMEs and the unorganised sector in India's economy as described in the passage. How do both together contribute to inclusive growth, and what is one major challenge each faces?",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-owygww",
+          "kind": "mcq-simple",
+          "text": "Which of the following BEST defines entrepreneurship?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Investing money in the stock market for returns",
+            "(B) Working as an employee in a large company",
+            "(C) Identifying a business opportunity, organising resources and taking financial risks to create a venture",
+            "(D) Receiving a government salary for public service"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-ims1f8",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "(B) Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(C) (A) is true, but (R) is false.",
+            "(D) (A) is false, but (R) is true."
+          ],
+          "assertion": "MSMEs are considered the backbone of India's economy.",
+          "reason": "MSMEs contribute approximately 30% of India's GDP, employ over 11 crore people and account for nearly 45% of India's total exports.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u0zex-uog2ra",
+          "kind": "mcq-simple",
+          "text": "Observe the data table (Tiffin meal: ₹60 -> ₹72 (+20%); Auto-rickshaw fare: ₹20 -> ₹24 (+20%); Vegetable per kg: ₹40 -> ₹48 (+20%); School stationery set: ₹100 -> ₹120 (+20%)). Based on the data above, which economic phenomenon is being described?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) Deflation",
+            "(B) Inflation",
+            "(C) Market failure",
+            "(D) Economic depression"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u0zex-7bh23z",
+          "kind": "mcq-simple",
+          "text": "A business has total assets of ₹18,000, a bank loan of ₹5,000 and money owed to a supplier of ₹3,000. What is the Owner's Capital?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "(A) ₹5,000",
+            "(B) ₹10,000",
+            "(C) ₹8,000",
+            "(D) ₹13,000"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u0zex-owv2r2",
+          "kind": "vsa",
+          "text": "\"A person earns a stable monthly income but still faces financial stress at the end of every month.\" Analyse the possible reasons for this situation.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-xqmdro",
+          "kind": "la-choice",
+          "text": "Explain the role of MSMEs in promoting employment, innovation and inclusive growth in India. Use relevant data to support your answer.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "A person saves regularly but keeps all savings as idle cash for 5 years. Analyse how inflation affects their savings over time and explain why investing would be a better alternative.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-37xhl5",
+          "kind": "la-choice",
+          "text": "\"India's startup ecosystem has transformed the country into a global hub for innovation and entrepreneurship, supported by government initiatives like Startup India, Make in India, Digital India and Stand-Up India.\" Describe the key features of each initiative and explain how they together support the ecosystem.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"The unorganised sector is the backbone of the Indian economy despite its many challenges.\" Justify this statement by examining the sector's contribution to employment and GDP, the challenges faced by its workers, and at least two measures that can be taken to support them.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u0zex-usmay3",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "FROM IDEA TO STARTUP - THE ENTREPRENEURIAL JOURNEY AND ITS CHALLENGES: In 2016, the Indian government launched the Startup India initiative to build a strong ecosystem for startups. The programme provides tax exemptions for 3 years, simplifies regulatory compliance and has created a Fund of Funds worth ₹10,000 crore to support startups through venture capital. Despite this strong government support, a report notes that nearly 90% of startups fail within the first five years due to lack of thorough market research, poor financial planning and inability to adapt to changing customer needs. Alongside the startup ecosystem, Micro, Small and Medium Enterprises (MSMEs) form the backbone of India's economy, contributing approximately 30% of GDP and employing over 11 crore people. The unorganised sector, which employs over 80% of India's workforce, provides essential services - from street vendors and domestic workers to small repair shops - that keep the economy functioning daily. Workers in this sector, however, face significant challenges: no formal employment contracts, low wages, no social security benefits and long working hours without legal protection.",
+          "parts": [
+            {
+              "text": "According to the passage, identify any TWO features of the Startup India initiative.",
+              "marks": "1"
+            },
+            {
+              "text": "According to the passage, state any TWO reasons why most startups fail within the first five years.",
+              "marks": "1"
+            },
+            {
+              "text": "Compare the role of MSMEs and the unorganised sector in India's economy as described in the passage. How do both together contribute to inclusive growth, and what is one major challenge each faces?",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-xsc4r4",
+          "kind": "mcq-simple",
+          "text": "Which of the following BEST defines entrepreneurship?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Investing money in the stock market for returns",
+            "Working as an employee in a large company",
+            "Identifying a business opportunity, organising resources and taking financial risks to create a venture",
+            "Receiving a government salary for public service"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-v8ihzl",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option.",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(A) is true, but (R) is false.",
+            "(A) is false, but (R) is true."
+          ],
+          "assertion": "MSMEs are considered the backbone of India's economy.",
+          "reason": "MSMEs contribute approximately 30% of India's GDP, employ over 11 crore people and account for nearly 45% of India's total exports.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u7zdj-xkl8zh",
+          "kind": "mcq-simple",
+          "text": "Observe the data table (Tiffin meal: ₹60 -> ₹72 (+20%); Auto-rickshaw fare: ₹20 -> ₹24 (+20%); Vegetable per kg: ₹40 -> ₹48 (+20%); School stationery set: ₹100 -> ₹120 (+20%)). Based on the data above, which economic phenomenon is being described?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "Deflation",
+            "Inflation",
+            "Market failure",
+            "Economic depression"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u7zdj-u6fscc",
+          "kind": "mcq-simple",
+          "text": "A business has total assets of ₹18,000, a bank loan of ₹5,000 and money owed to a supplier of ₹3,000. What is the Owner's Capital?",
+          "marks": "1",
+          "archived": true,
+          "statements": [],
+          "options": [
+            "₹5,000",
+            "₹10,000",
+            "₹8,000",
+            "₹13,000"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u7zdj-ogmj1j",
+          "kind": "vsa",
+          "text": "\"A person earns a stable monthly income but still faces financial stress at the end of every month.\" Analyse the possible reasons for this situation.",
+          "marks": "2",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-ajbu9n",
+          "kind": "la-choice",
+          "text": "Explain the role of MSMEs in promoting employment, innovation and inclusive growth in India. Use relevant data to support your answer.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "A person saves regularly but keeps all savings as idle cash for 5 years. Analyse how inflation affects their savings over time and explain why investing would be a better alternative.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-nausyj",
+          "kind": "la-choice",
+          "text": "\"India's startup ecosystem has transformed the country into a global hub for innovation and entrepreneurship, supported by government initiatives like Startup India, Make in India, Digital India and Stand-Up India.\" Describe the key features of each initiative and explain how they together support the ecosystem.",
+          "marks": "5",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "\"The unorganised sector is the backbone of the Indian economy despite its many challenges.\" Justify this statement by examining the sector's contribution to employment and GDP, the challenges faced by its workers, and at least two measures that can be taken to support them.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u7zdj-80wrnp",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": true,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "FROM IDEA TO STARTUP - THE ENTREPRENEURIAL JOURNEY AND ITS CHALLENGES: In 2016, the Indian government launched the Startup India initiative to build a strong ecosystem for startups. The programme provides tax exemptions for 3 years, simplifies regulatory compliance and has created a Fund of Funds worth ₹10,000 crore to support startups through venture capital. Despite this strong government support, a report notes that nearly 90% of startups fail within the first five years due to lack of thorough market research, poor financial planning and inability to adapt to changing customer needs. Alongside the startup ecosystem, Micro, Small and Medium Enterprises (MSMEs) form the backbone of India's economy, contributing approximately 30% of GDP and employing over 11 crore people. The unorganised sector, which employs over 80% of India's workforce, provides essential services - from street vendors and domestic workers to small repair shops - that keep the economy functioning daily. Workers in this sector, however, face significant challenges: no formal employment contracts, low wages, no social security benefits and long working hours without legal protection.",
+          "parts": [
+            {
+              "text": "According to the passage, identify any TWO features of the Startup India initiative.",
+              "marks": "1"
+            },
+            {
+              "text": "According to the passage, state any TWO reasons why most startups fail within the first five years.",
+              "marks": "1"
+            },
+            {
+              "text": "Compare the role of MSMEs and the unorganised sector in India's economy as described in the passage. How do both together contribute to inclusive growth, and what is one major challenge each faces?",
+              "marks": "2"
+            }
+          ],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-m95r7z",
+          "kind": "mcq-simple",
+          "text": "Which of the following BEST defines entrepreneurship?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Investing money in the stock market for returns",
+            "Working as an employee in a large company",
+            "Identifying a business opportunity, organising resources and taking financial risks to create a venture",
+            "Receiving a government salary for public service"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-muu15g",
+          "kind": "mcq-reasoning",
+          "text": "A statement of Assertion (A) is followed by a statement of Reason (R). Choose the correct option:",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+            "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+            "(A) is true, but (R) is false.",
+            "(A) is false, but (R) is true."
+          ],
+          "assertion": "MSMEs are considered the backbone of India's economy.",
+          "reason": "MSMEs contribute approximately 30% of India's GDP, employ over 11 crore people and account for nearly 45% of India's total exports.",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 1
+        },
+        {
+          "id": "my5u8v4n-qh3l14",
+          "kind": "mcq-simple",
+          "text": "Observe the data table (Tiffin meal: ₹60 -> ₹72 (+20%); Auto-rickshaw fare: ₹20 -> ₹24 (+20%); Vegetable per kg: ₹40 -> ₹48 (+20%); School stationery set: ₹100 -> ₹120 (+20%)). Based on the data above, which economic phenomenon is being described?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "Deflation",
+            "Inflation",
+            "Market failure",
+            "Economic depression"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u8v4n-41mko4",
+          "kind": "mcq-simple",
+          "text": "A business has total assets of ₹18,000, a bank loan of ₹5,000 and money owed to a supplier of ₹3,000. What is the Owner's Capital?",
+          "marks": "1",
+          "archived": false,
+          "statements": [],
+          "options": [
+            "₹5,000",
+            "₹10,000",
+            "₹8,000",
+            "₹13,000"
+          ],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": [],
+          "optionsPerRow": 2
+        },
+        {
+          "id": "my5u8v4n-tz9oy7",
+          "kind": "vsa",
+          "text": "\"A person earns a stable monthly income but still faces financial stress at the end of every month.\" Analyse the possible reasons for this situation.",
+          "marks": "2",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-qeojhq",
+          "kind": "la-choice",
+          "text": "(a) Explain the role of MSMEs in promoting employment, innovation and inclusive growth in India. Use relevant data to support your answer.",
+          "marks": "5",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "(b) A person saves regularly but keeps all savings as idle cash for 5 years. Analyse how inflation affects their savings over time and explain why investing would be a better alternative.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-n5l3sp",
+          "kind": "la-choice",
+          "text": "(a) \"India's startup ecosystem has transformed the country into a global hub for innovation and entrepreneurship, supported by government initiatives like Startup India, Make in India, Digital India and Stand-Up India.\" Describe the key features of each initiative and explain how they together support the ecosystem.",
+          "marks": "5",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "(b) \"The unorganised sector is the backbone of the Indian economy despite its many challenges.\" Justify this statement by examining the sector's contribution to employment and GDP, the challenges faced by its workers, and at least two measures that can be taken to support them.",
+          "passage": "",
+          "parts": [],
+          "places": []
+        },
+        {
+          "id": "my5u8v4n-61tsuk",
+          "kind": "case",
+          "text": "Read the following passage and answer the questions that follow.",
+          "marks": "4",
+          "archived": false,
+          "statements": [],
+          "options": [],
+          "assertion": "",
+          "reason": "",
+          "pairs": [],
+          "image": "",
+          "alternative": "",
+          "passage": "In 2016, the Indian government launched the Startup India initiative to build a strong ecosystem for startups. The programme provides tax exemptions for 3 years, simplifies regulatory compliance and has created a Fund of Funds worth ₹10,000 crore to support startups through venture capital. Despite this strong government support, a report notes that nearly 90% of startups fail within the first five years due to lack of thorough market research, poor financial planning and inability to adapt to changing customer needs. Alongside the startup ecosystem, Micro, Small and Medium Enterprises (MSMEs) form the backbone of India's economy, contributing approximately 30% of GDP and employing over 11 crore people. The unorganised sector, which employs over 80% of India's workforce, provides essential services - from street vendors and domestic workers to small repair shops - that keep the economy functioning daily. Workers in this sector, however, face significant challenges: no formal employment contracts, low wages, no social security benefits and long working hours without legal protection.",
+          "parts": [
+            {
+              "text": "According to the passage, identify any TWO features of the Startup India initiative.",
+              "marks": "1"
+            },
+            {
+              "text": "According to the passage, state any TWO reasons why most startups fail within the first five years.",
+              "marks": "1"
+            },
+            {
+              "text": "Compare the role of MSMEs and the unorganised sector in India's economy as described in the passage. How do both together contribute to inclusive growth, and what is one major challenge each faces?",
+              "marks": "2"
+            }
+          ],
+          "places": [],
+          "passageTitle": "FROM IDEA TO STARTUP - THE ENTREPRENEURIAL JOURNEY AND ITS CHALLENGES: "
+        }
+      ]
+    },
+    "style": {
+      "font": "calibri",
+      "margins": {
+        "top": 12.7,
+        "right": 12.7,
+        "bottom": 12.7,
+        "left": 12.7
+      },
+      "text": {
+        "schoolName": {
+          "bold": true,
+          "italic": false,
+          "underline": true,
+          "size": 18
+        },
+        "examDetails": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 16
+        },
+        "set": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "timeAndMarks": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "instructionsHeading": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "instructions": {
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "sectionHeading": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "question": {
+          "bold": true,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "writtenQuestion": {
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        },
+        "answers": {
+          "bold": false,
+          "italic": false,
+          "underline": false,
+          "size": 14
+        }
+      }
+    },
+    "fileName": ""
+  }
+}

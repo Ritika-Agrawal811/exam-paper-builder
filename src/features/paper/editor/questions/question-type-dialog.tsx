@@ -11,6 +11,7 @@ import {
   PenLine,
   Scale,
   Split,
+  Table2,
   X,
   type LucideIcon,
 } from "lucide-react";
@@ -20,9 +21,11 @@ import { questionGroups, type QuestionKind } from "@/features/paper/model/questi
 
 const icons: Record<QuestionKind, LucideIcon> = {
   "mcq-simple": ListChecks,
+  "mcq-sequence": Table2,
   "mcq-statements": ListOrdered,
   "mcq-reasoning": Scale,
   "mcq-match": ArrowLeftRight,
+  "mcq-correct-pair": ListChecks,
   "mcq-image": ImageIcon,
   vsa: PenLine,
   "vsa-choice": Split,

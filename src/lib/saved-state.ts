@@ -35,14 +35,32 @@ function write(key: string, value: unknown, isDefault: boolean) {
  * State that is kept in localStorage, so it survives a refresh.
  * Only use it in components that render in the browser alone.
  */
-export function useSavedState<T>(key: string, fallback: T) {
-  const [value, setValue] = useState<T>(() => read<T>(key) ?? fallback);
+export function useSavedState<T>(key: string, fallback: T, initial?: T) {
+  const [value, setValue] = useState<T>(
+    () => initial ?? read<T>(key) ?? fallback,
+  );
 
   useEffect(() => {
     write(key, value, value === fallback);
   }, [key, value, fallback]);
 
   return [value, setValue] as const;
+}
+
+export function readText(key: string) {
+  try {
+    return window.localStorage.getItem(key);
+  } catch {
+    return null;
+  }
+}
+
+export function writeText(key: string, text: string) {
+  try {
+    window.localStorage.setItem(key, text);
+  } catch {
+    // The saved values themselves report a full or blocked storage.
+  }
 }
 
 /**
@@ -52,15 +70,21 @@ export function useSavedState<T>(key: string, fallback: T) {
 export const useStoredText = (key: string) =>
   useSyncExternalStore(
     subscribe,
-    () => {
-      try {
-        return window.localStorage.getItem(key);
-      } catch {
-        return null;
-      }
-    },
+    () => readText(key),
     () => null,
   );
+
+/** Like useStoredText, for several keys at once. */
+export function useStoredTexts(keys: string[]) {
+  // One string, because the snapshot must compare equal while nothing changes.
+  const snapshot = useSyncExternalStore(
+    subscribe,
+    () => JSON.stringify(keys.map(readText)),
+    () => "[]",
+  );
+  const texts = JSON.parse(snapshot) as (string | null)[];
+  return new Map(keys.map((key, index) => [key, texts[index] ?? null]));
+}
 
 /** Erases saved work for good. */
 export function removeSaved(keys: string[]) {

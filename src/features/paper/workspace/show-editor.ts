@@ -28,3 +28,20 @@ export function showEditor(
   highlight(editor);
   editor.scrollIntoView({ block: "start" });
 }
+
+/** Goes from a question's editor to where it is printed. */
+export function showInPreview(
+  questionId: string,
+  /** Should put the preview on screen. */
+  show: () => void,
+) {
+  flushSync(show);
+
+  const target = document.querySelector<HTMLElement>(
+    `#panel-preview [data-paper-question="${CSS.escape(questionId)}"]`,
+  );
+  if (!target) return;
+  target.focus({ preventScroll: true });
+  highlight(target);
+  target.scrollIntoView({ block: "center" });
+}

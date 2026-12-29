@@ -39,7 +39,9 @@ export function editable(
   if (!onSelect) return { className };
 
   return {
-    className: `${className} cursor-pointer -outline-offset-2 outline-blue-600 hover:bg-blue-500/10 hover:outline-2 focus-visible:bg-blue-500/10 focus-visible:outline-2`,
+    // Lets the editor find a question on the paper.
+    "data-paper-question": target.questionId,
+    className: `${className} data-highlight:bg-blue-500/10 data-highlight:outline-2 cursor-pointer -outline-offset-2 outline-blue-600 hover:bg-blue-500/10 hover:outline-2 focus-visible:bg-blue-500/10 focus-visible:outline-2`,
     title,
     tabIndex: 0,
     onClick: () => onSelect(target),

@@ -35,8 +35,8 @@ export function DeletePaperDialog({
           Delete {name}?
         </h2>
         <p className="text-sm text-foreground/60">
-          Its questions and settings will be erased from this browser. This
-          cannot be undone.
+          Its questions and settings will be erased from this browser, and its
+          file deleted from saved-paper. This cannot be undone.
         </p>
         <div className="flex justify-end gap-2 border-t border-foreground/10 pt-4">
           {/* First, so that it has the focus and Enter does no harm. */}

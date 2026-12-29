@@ -17,6 +17,9 @@ import { questionContent } from "@/features/paper/export/word/question";
 import type { NumberedSection } from "@/features/paper/model/paper";
 import { questionMarks } from "@/features/paper/model/questions";
 
+/** Points at each side of the question column, to match the preview. */
+const questionPadding = 8;
+
 /** The S.NO, question and MARKS rows of every section. */
 export async function questionRows(
   sections: NumberedSection[],
@@ -38,8 +41,8 @@ export async function questionRows(
       margins: {
         top: twips(padding),
         bottom: twips(padding),
-        left: twips(column === 1 ? 12 : 3),
-        right: twips(column === 1 ? 12 : 3),
+        left: twips(column === 1 ? questionPadding : 3),
+        right: twips(column === 1 ? questionPadding : 3),
       },
       children,
     });
@@ -70,7 +73,7 @@ export async function questionRows(
             ]),
             cell(
               1,
-              await questionContent(question, builders, columns[1] - twips(24)),
+              await questionContent(question, builders, columns[1] - twips(2 * questionPadding)),
             ),
             cell(2, [para("question", marks && `[${marks}]`, centred)]),
           ],
